@@ -1,7 +1,8 @@
 "use client";
 
 import React from "react";
-import { CircleCheck, TrendingUp, MapPin, BarChart3 } from "lucide-react";
+import Image from "next/image";
+import { CircleCheck, TrendingUp, MapPin } from "lucide-react";
 
 export default function Hero() {
   return (
@@ -10,7 +11,7 @@ export default function Hero() {
       style={{
         position: "relative",
         paddingTop: "42px",
-        paddingBottom: "28px",
+        paddingBottom: "32px",
         overflow: "visible",
         zIndex: 10,
         width: "100%",
@@ -49,7 +50,7 @@ export default function Hero() {
             >
               <path
                 d="M6 16L1 14M10 8L6 3M16 6L16 1"
-                stroke="#2563EB"
+                stroke="#EA580C"
                 strokeWidth="2.5"
                 strokeLinecap="round"
               />
@@ -70,8 +71,8 @@ export default function Hero() {
                 gap: "8px",
               }}
             >
-              <MapPin size={15} color="#2563EB" />
-              <span>Bangalore, KA • Open for HR Intern Roles</span>
+              <MapPin size={15} color="#0F766E" />
+              <span>Delhi • Growth, Marketing &amp; Operations</span>
             </div>
 
             <svg
@@ -88,7 +89,7 @@ export default function Hero() {
             >
               <path
                 d="M26 16L31 14M22 8L26 3M16 6L16 1"
-                stroke="#2563EB"
+                stroke="#EA580C"
                 strokeWidth="2.5"
                 strokeLinecap="round"
               />
@@ -100,10 +101,10 @@ export default function Hero() {
         <h1
           style={{
             fontSize: "clamp(2.3rem, 4.5vw, 3.85rem)",
-            fontWeight: 700,
-            lineHeight: 1.13,
+            fontWeight: 800,
+            lineHeight: 1.12,
             letterSpacing: "-0.04em",
-            maxWidth: "920px",
+            maxWidth: "940px",
             margin: "0 auto 14px auto",
             textAlign: "center",
           }}
@@ -116,7 +117,7 @@ export default function Hero() {
               display: "inline-block",
             }}
           >
-            Pranav Bakshi
+            Aditya Kumar
             <svg
               viewBox="0 0 260 18"
               fill="none"
@@ -130,29 +131,29 @@ export default function Hero() {
             >
               <path
                 d="M3 12C65 4 195 4 257 12"
-                stroke="#F59E0B"
+                stroke="#EA580C"
                 strokeWidth="4"
                 strokeLinecap="round"
               />
             </svg>
           </span>{" "}
           <span className="wave-hand">👋</span>,<br />
-          HR Operations &amp; Recruitment Enthusiast
+          Growth, Marketing &amp; Operations Strategist
         </h1>
 
         <p
           style={{
             fontSize: "clamp(1.02rem, 1.8vw, 1.2rem)",
             color: "var(--text-secondary)",
-            maxWidth: "740px",
+            maxWidth: "750px",
             margin: "0 auto 38px auto",
             fontWeight: 500,
             textAlign: "center",
           }}
         >
-          MBA candidate &amp; BBA graduate combining recruitment sourcing, 5-intern team leadership, and data reporting with{" "}
-          <strong style={{ color: "var(--text-primary)" }}>MS Excel</strong> &amp;{" "}
-          <strong style={{ color: "var(--text-primary)" }}>Power BI</strong>.
+          BBA graduate &amp; MBA candidate (LPU &apos;28) with 2 years at{" "}
+          <strong style={{ color: "var(--text-primary)" }}>IndiGo</strong> turning high-volume client communication,{" "}
+          <strong style={{ color: "var(--text-primary)" }}>Excel KPI tracking</strong>, and process fixes into measurable growth.
         </p>
 
         {/* Hero 3-Column Stage */}
@@ -163,7 +164,7 @@ export default function Hero() {
             width: "100%",
             maxWidth: "1140px",
             margin: "0 auto",
-            minHeight: "420px",
+            minHeight: "430px",
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",
@@ -173,7 +174,7 @@ export default function Hero() {
           <div
             className="hero-side-card hero-left-card"
             style={{
-              width: "275px",
+              width: "278px",
               textAlign: "left",
               zIndex: 10,
               flexShrink: 0,
@@ -182,9 +183,9 @@ export default function Hero() {
             <div
               style={{
                 fontSize: "2.8rem",
-                color: "var(--accent-primary)",
+                color: "var(--accent-coral)",
                 fontFamily: "var(--font-heading)",
-                fontWeight: 700,
+                fontWeight: 800,
                 lineHeight: 0.8,
                 marginBottom: "8px",
               }}
@@ -200,7 +201,7 @@ export default function Hero() {
                 marginBottom: "12px",
               }}
             >
-              Led a team of 5 interns and generated 120+ qualified leads while driving structured MS Office reporting, confidentiality, and stakeholder follow-ups.
+              Cut average issue-resolution time from hours to minutes at IndiGo while keeping every shipment audit-clean with zero compliance findings.
             </p>
             <div style={{ display: "flex", alignItems: "center", gap: "7px" }}>
               <span
@@ -211,7 +212,7 @@ export default function Hero() {
                   width: "20px",
                   height: "20px",
                   borderRadius: "50%",
-                  background: "var(--accent-green)",
+                  background: "var(--accent-primary)",
                   color: "#fff",
                 }}
               >
@@ -224,156 +225,92 @@ export default function Hero() {
                   color: "var(--text-primary)",
                 }}
               >
-                InternzValley Team Leader
+                Ex-Cargo Operations, IndiGo
               </span>
             </div>
           </div>
 
-          {/* Center Executive Monogram & Analytics Card Stage */}
+          {/* Center Arched Portrait Stage */}
           <div
             className="hero-portrait-stage"
             style={{
               position: "relative",
               width: "370px",
-              height: "410px",
+              height: "420px",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
               flexShrink: 0,
             }}
           >
-            {/* Arched Visual Card */}
+            {/* Arched Portrait Frame */}
             <div
               style={{
                 position: "relative",
                 width: "320px",
-                height: "380px",
+                height: "390px",
                 borderRadius: "160px 160px 28px 28px",
-                background: "linear-gradient(160deg, #1E3A8A 0%, #2563EB 55%, #3B82F6 100%)",
+                background: "linear-gradient(160deg, #0D635C 0%, #0F766E 60%, #14B8A6 100%)",
                 border: "2.5px solid var(--border-dark)",
                 boxShadow: "var(--shadow-pop)",
                 zIndex: 2,
-                display: "flex",
-                flexDirection: "column",
-                alignItems: "center",
-                justifyContent: "center",
-                padding: "32px 24px 64px 24px",
                 overflow: "hidden",
               }}
             >
-              {/* Subtle Grid Pattern Overlay */}
+              <Image
+                src="/aditya.jpg"
+                alt="Aditya Kumar portrait"
+                fill
+                priority
+                sizes="320px"
+                style={{
+                  objectFit: "cover",
+                  objectPosition: "center top",
+                }}
+              />
+
+              {/* Subtle bottom gradient for action pill legibility */}
               <div
                 style={{
                   position: "absolute",
                   inset: 0,
-                  backgroundImage:
-                    "linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px)",
-                  backgroundSize: "24px 24px",
+                  background:
+                    "linear-gradient(to top, rgba(16, 22, 25, 0.72) 0%, rgba(16, 22, 25, 0.08) 38%, transparent 65%)",
                   pointerEvents: "none",
                 }}
               />
 
-              {/* Top Mini KPI */}
+              {/* Top Role Tag */}
               <div
                 style={{
-                  position: "relative",
-                  zIndex: 2,
+                  position: "absolute",
+                  top: "18px",
+                  left: "50%",
+                  transform: "translateX(-50%)",
+                  zIndex: 3,
                   display: "inline-flex",
                   alignItems: "center",
                   gap: "6px",
-                  background: "rgba(17, 19, 24, 0.45)",
+                  background: "rgba(16, 22, 25, 0.78)",
+                  backdropFilter: "blur(8px)",
                   border: "1px solid rgba(255, 255, 255, 0.25)",
                   color: "#FFFFFF",
                   padding: "4px 12px",
                   borderRadius: "var(--radius-full)",
-                  fontSize: "0.75rem",
+                  fontSize: "0.72rem",
                   fontWeight: 700,
-                  marginBottom: "18px",
-                }}
-              >
-                <BarChart3 size={13} color="#F59E0B" />
-                <span>HR • Excel • Power BI</span>
-              </div>
-
-              {/* Center Monogram Emblem */}
-              <div
-                style={{
-                  position: "relative",
-                  zIndex: 2,
-                  width: "126px",
-                  height: "126px",
-                  borderRadius: "50%",
-                  background: "#FFFFFF",
-                  border: "3px solid var(--border-dark)",
-                  boxShadow: "0 12px 28px rgba(17, 19, 24, 0.3)",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  flexDirection: "column",
-                  marginBottom: "16px",
+                  whiteSpace: "nowrap",
                 }}
               >
                 <span
                   style={{
-                    fontFamily: "var(--font-heading)",
-                    fontSize: "2.8rem",
-                    fontWeight: 700,
-                    color: "var(--bg-dark)",
-                    letterSpacing: "-0.04em",
-                    lineHeight: 1,
+                    width: "6px",
+                    height: "6px",
+                    borderRadius: "50%",
+                    backgroundColor: "#34D399",
                   }}
-                >
-                  PB
-                </span>
-                <span
-                  style={{
-                    fontSize: "0.68rem",
-                    fontWeight: 800,
-                    color: "var(--accent-primary)",
-                    letterSpacing: "0.08em",
-                    textTransform: "uppercase",
-                    marginTop: "2px",
-                  }}
-                >
-                  Bengaluru
-                </span>
-              </div>
-
-              {/* Mini Chart Bars Decoration */}
-              <div
-                style={{
-                  position: "relative",
-                  zIndex: 2,
-                  display: "flex",
-                  alignItems: "flex-end",
-                  gap: "6px",
-                  height: "34px",
-                  marginBottom: "10px",
-                }}
-              >
-                {[14, 22, 18, 28, 34, 26].map((h, i) => (
-                  <div
-                    key={i}
-                    style={{
-                      width: "8px",
-                      height: `${h}px`,
-                      borderRadius: "4px",
-                      background: i === 4 ? "#F59E0B" : "rgba(255,255,255,0.75)",
-                    }}
-                  />
-                ))}
-              </div>
-
-              <div
-                style={{
-                  position: "relative",
-                  zIndex: 2,
-                  color: "rgba(255, 255, 255, 0.92)",
-                  fontSize: "0.82rem",
-                  fontWeight: 600,
-                }}
-              >
-                MBA Candidate • BBA &apos;23
+                />
+                <span>Delhi • MBA &apos;28</span>
               </div>
             </div>
 
@@ -382,42 +319,42 @@ export default function Hero() {
               className="sticker-pill dark"
               style={{
                 position: "absolute",
-                top: "42px",
-                left: "-18px",
+                top: "44px",
+                left: "-22px",
                 zIndex: 15,
                 transform: "rotate(-6deg)",
               }}
             >
-              <span>📊</span>
-              <span>Power BI</span>
+              <span>📈</span>
+              <span>Growth &amp; Ops</span>
             </div>
 
             <div
               className="sticker-pill dark"
               style={{
                 position: "absolute",
-                top: "68px",
-                right: "-22px",
+                top: "72px",
+                right: "-24px",
                 zIndex: 15,
                 transform: "rotate(6deg)",
               }}
             >
-              <span>📗</span>
-              <span>MS Excel</span>
+              <span>📊</span>
+              <span>Excel KPIs</span>
             </div>
 
             <div
               className="sticker-pill dark"
               style={{
                 position: "absolute",
-                bottom: "105px",
-                left: "-24px",
+                bottom: "108px",
+                left: "-26px",
                 zIndex: 15,
                 transform: "rotate(4deg)",
               }}
             >
-              <span>👥</span>
-              <span>HR Operations</span>
+              <span>🤝</span>
+              <span>Outreach</span>
             </div>
 
             <div
@@ -430,8 +367,8 @@ export default function Hero() {
                 transform: "rotate(-4deg)",
               }}
             >
-              <span>🎯</span>
-              <span>Sourcing</span>
+              <span>⚡</span>
+              <span>Root-Cause Fix</span>
             </div>
 
             {/* Floating Glass Pill Action Bar */}
@@ -444,13 +381,13 @@ export default function Hero() {
                 zIndex: 25,
                 display: "inline-flex",
                 alignItems: "center",
-                background: "rgba(17, 19, 24, 0.94)",
+                background: "rgba(16, 22, 25, 0.94)",
                 backdropFilter: "blur(16px)",
                 WebkitBackdropFilter: "blur(16px)",
                 border: "2px solid var(--border-dark)",
                 borderRadius: "var(--radius-full)",
                 padding: "4px 5px",
-                boxShadow: "0 8px 25px rgba(0, 0, 0, 0.25)",
+                boxShadow: "0 8px 25px rgba(0, 0, 0, 0.28)",
                 whiteSpace: "nowrap",
               }}
             >
@@ -471,7 +408,7 @@ export default function Hero() {
                   transition: "all 0.2s ease",
                 }}
               >
-                <span>Projects</span>
+                <span>Case Studies</span>
                 <span style={{ fontSize: "0.95rem" }}>↗</span>
               </a>
               <a
@@ -486,7 +423,7 @@ export default function Hero() {
                   textDecoration: "none",
                 }}
               >
-                Hire me
+                Connect
               </a>
             </div>
           </div>
@@ -495,7 +432,7 @@ export default function Hero() {
           <div
             className="hero-side-card hero-right-card"
             style={{
-              width: "260px",
+              width: "268px",
               textAlign: "right",
               zIndex: 10,
               flexShrink: 0,
@@ -504,14 +441,14 @@ export default function Hero() {
             <div
               style={{
                 fontFamily: "var(--font-heading)",
-                fontSize: "clamp(2.2rem, 3vw, 2.8rem)",
-                fontWeight: 700,
+                fontSize: "clamp(2.1rem, 3vw, 2.7rem)",
+                fontWeight: 800,
                 color: "var(--text-primary)",
                 letterSpacing: "-0.04em",
                 lineHeight: 1,
               }}
             >
-              MBA @ LPU
+              2+ Years
             </div>
             <p
               style={{
@@ -522,7 +459,7 @@ export default function Hero() {
                 lineHeight: 1.35,
               }}
             >
-              BBA • Kristu Jayanti College (2023)
+              IndiGo Cargo Ops • MBA @ LPU (2028)
             </p>
             <div
               style={{
@@ -532,15 +469,15 @@ export default function Hero() {
                 marginTop: "12px",
                 padding: "5px 12px",
                 borderRadius: "var(--radius-full)",
-                background: "var(--accent-green-bg)",
-                color: "#047857",
+                background: "var(--accent-coral-bg)",
+                color: "#C2410C",
                 fontSize: "0.78rem",
                 fontWeight: 700,
-                border: "1px solid rgba(16, 185, 129, 0.3)",
+                border: "1px solid rgba(234, 88, 12, 0.3)",
               }}
             >
               <TrendingUp size={14} />
-              <span>+20% Team Task Completion</span>
+              <span>Zero Audit Findings</span>
             </div>
           </div>
         </div>

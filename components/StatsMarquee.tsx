@@ -3,14 +3,14 @@
 import React from "react";
 
 const stats = [
-  { value: "120+", label: "Qualified Leads Sourced" },
-  { value: "5", label: "Interns Led & Guided" },
-  { value: "20%", label: "On-Time Task Boost" },
-  { value: "30%", label: "Faster Record Search" },
-  { value: "150+", label: "Tracker Entries Managed" },
-  { value: "80+", label: "Stakeholder Follow-Ups" },
-  { value: "40+", label: "Target Accounts Researched" },
-  { value: "30+", label: "Survey Respondents Analyzed" },
+  { value: "2+ Yrs", label: "IndiGo Cargo Operations" },
+  { value: "Hrs → Mins", label: "Issue Resolution Speed" },
+  { value: "100%", label: "Audit-Clean Shipments" },
+  { value: "0", label: "Compliance Findings" },
+  { value: "6 Mos", label: "Root-Cause Delay Fixes" },
+  { value: "360°", label: "Client & Vendor SPOC" },
+  { value: "2028", label: "MBA @ Lovely Professional Univ." },
+  { value: "3 Yrs", label: "BBA @ Kristu Jayanti College" },
 ];
 
 function StarIcon() {
@@ -20,9 +20,9 @@ function StarIcon() {
         width="36"
         height="36"
         viewBox="0 0 48 48"
-        fill="#F59E0B"
+        fill="#EA580C"
         style={{
-          filter: "drop-shadow(0 0 10px rgba(245, 158, 11, 0.45))",
+          filter: "drop-shadow(0 0 10px rgba(234, 88, 12, 0.45))",
           transform: "rotate(12deg)",
         }}
       >
@@ -80,7 +80,7 @@ export default function StatsMarquee() {
                 <span
                   style={{
                     fontFamily: "var(--font-heading)",
-                    fontSize: "clamp(2.4rem, 4.5vw, 3.6rem)",
+                    fontSize: "clamp(2.2rem, 4.2vw, 3.4rem)",
                     fontWeight: 700,
                     color: "#FFFFFF",
                     lineHeight: 1,
@@ -91,7 +91,7 @@ export default function StatsMarquee() {
                 </span>
                 <span
                   style={{
-                    color: "#D6DCEB",
+                    color: "#CBD5E1",
                     fontSize: "0.9rem",
                     fontWeight: 600,
                     marginTop: "8px",

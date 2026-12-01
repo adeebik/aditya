@@ -4,34 +4,33 @@ import React, { useState } from "react";
 
 interface SkillItem {
   name: string;
-  category: "hr" | "biz" | "tools";
+  category: "growth" | "tools" | "style";
   bg?: string;
   featured?: boolean;
 }
 
 const allSkills: SkillItem[] = [
-  // Featured Analytics & Office Tools (explicitly highlighted)
-  { name: "Power BI", category: "tools", bg: "#FFFBEB", featured: true },
+  // Growth & Marketing
+  { name: "Stakeholder Outreach", category: "growth", bg: "#E6F6F4", featured: true },
+  { name: "Customer Feedback Analysis", category: "growth", bg: "#FFF3EB", featured: true },
+  { name: "Performance Reporting", category: "growth", bg: "#ECFDF5" },
+  { name: "Written Communication", category: "growth", bg: "#FFFFFF" },
+  { name: "Campaign Conversion Tracking", category: "growth", bg: "#FFFBEB" },
+  { name: "Student & Audience Engagement", category: "growth", bg: "#FFFFFF" },
+
+  // Tools & Reporting
   { name: "MS Excel", category: "tools", bg: "#ECFDF5", featured: true },
-  { name: "Tableau", category: "tools", bg: "#EFF6FF" },
-  { name: "MS Word", category: "tools", bg: "#FFFFFF" },
-  { name: "MS PowerPoint", category: "tools", bg: "#FFFFFF" },
+  { name: "MS PowerPoint", category: "tools", bg: "#FFF3EB" },
+  { name: "MS Word", category: "tools", bg: "#E6F6F4" },
+  { name: "Operational KPI Dashboards", category: "tools", bg: "#FFFFFF" },
+  { name: "Audit & Data Accuracy", category: "tools", bg: "#FFFBEB" },
 
-  // HR & Recruitment
-  { name: "HR Operations", category: "hr", bg: "#EFF6FF" },
-  { name: "Employee Engagement", category: "hr", bg: "#FFFFFF" },
-  { name: "Recruitment Sourcing", category: "hr", bg: "#ECFDF5" },
-  { name: "HR Reports", category: "hr", bg: "#FFFBEB" },
-  { name: "HR Trackers & Records", category: "hr", bg: "#FFFFFF" },
-  { name: "Onboarding & Mentoring", category: "hr", bg: "#EFF6FF" },
-
-  // Business & Marketing
-  { name: "Market Research", category: "biz", bg: "#FFFFFF" },
-  { name: "Lead Generation", category: "biz", bg: "#EFF6FF" },
-  { name: "Customer Outreach", category: "biz", bg: "#FFFBEB" },
-  { name: "Digital Marketing", category: "biz", bg: "#FFFFFF" },
-  { name: "Reporting & Documentation", category: "biz", bg: "#ECFDF5" },
-  { name: "Team Leadership", category: "biz", bg: "#FFFFFF" },
+  // Working Style
+  { name: "Problem-Solving", category: "style", bg: "#E6F6F4" },
+  { name: "Active Listening", category: "style", bg: "#FFFFFF" },
+  { name: "Patience Under Pressure", category: "style", bg: "#FFF3EB" },
+  { name: "Root-Cause Analysis", category: "style", bg: "#FFFFFF" },
+  { name: "Cross-Functional Alignment", category: "style", bg: "#ECFDF5" },
 ];
 
 export default function SkillsTools() {
@@ -62,14 +61,14 @@ export default function SkillsTools() {
             >
               <path
                 d="M12 28L4 32M16 18L6 14M24 12L20 2"
-                stroke="#2563EB"
+                stroke="#EA580C"
                 strokeWidth="3"
                 strokeLinecap="round"
               />
             </svg>
 
             <h2 className="section-title" style={{ marginBottom: 0 }}>
-              <span style={{ color: "var(--accent-primary)", marginRight: "4px" }}>*</span>
+              <span style={{ color: "var(--accent-coral)", marginRight: "4px" }}>*</span>
               skills<span className="dot">.</span>
             </h2>
 
@@ -87,7 +86,7 @@ export default function SkillsTools() {
             >
               <path
                 d="M28 28L36 32M24 18L34 14M16 12L20 2"
-                stroke="#2563EB"
+                stroke="#EA580C"
                 strokeWidth="3"
                 strokeLinecap="round"
               />
@@ -95,19 +94,18 @@ export default function SkillsTools() {
           </div>
 
           <p className="section-subtitle" style={{ margin: "16px auto 32px auto", textAlign: "center" }}>
-            Combining HR operations, recruitment sourcing, and team coordination with structured data reporting in{" "}
-            <strong style={{ color: "var(--text-primary)" }}>Power BI</strong>,{" "}
-            <strong style={{ color: "var(--text-primary)" }}>MS Excel</strong>, and{" "}
-            <strong style={{ color: "var(--text-primary)" }}>Tableau</strong>.
+            Pairing structured{" "}
+            <strong style={{ color: "var(--text-primary)" }}>MS Office &amp; Excel reporting</strong> with{" "}
+            <strong style={{ color: "var(--text-primary)" }}>stakeholder outreach</strong>, feedback loops, and calm problem-solving under pressure.
           </p>
 
           {/* Filter Tabs */}
           <div style={{ display: "flex", justifyContent: "center", flexWrap: "wrap", gap: "10px", marginBottom: "36px" }}>
             {[
-              { id: "all", label: "All Skills" },
-              { id: "hr", label: "HR & Recruitment" },
-              { id: "tools", label: "Power BI, Excel & Tools" },
-              { id: "biz", label: "Business & Marketing" },
+              { id: "all", label: "All Capabilities" },
+              { id: "growth", label: "Growth & Marketing" },
+              { id: "tools", label: "MS Office & Reporting" },
+              { id: "style", label: "Working Style" },
             ].map((tab) => {
               const isActive = activeTab === tab.id;
               return (
@@ -156,7 +154,7 @@ export default function SkillsTools() {
                   backgroundColor: skill.bg || "#FFFFFF",
                 }}
               >
-                <span style={{ color: skill.featured ? "var(--accent-amber)" : "var(--accent-primary)" }}>
+                <span style={{ color: skill.featured ? "var(--accent-coral)" : "var(--accent-primary)" }}>
                   {skill.featured ? "★" : "✦"}
                 </span>
                 <span>{skill.name}</span>
@@ -165,14 +163,14 @@ export default function SkillsTools() {
           </div>
         </div>
 
-        {/* Tools Section */}
+        {/* Tools & Capabilities Section */}
         <div style={{ marginTop: "80px" }}>
           <div style={{ textAlign: "center", marginBottom: "40px" }}>
             <h2 className="section-title">
-              tools<span className="dot">.</span>
+              toolkit<span className="dot">.</span>
             </h2>
             <p className="section-subtitle" style={{ margin: "0 auto", textAlign: "center" }}>
-              Core analytics, reporting, and productivity tools I use to track pipelines, analyze survey data, and support management decisions.
+              The marketing, reporting, and interpersonal toolkit I rely on to drive outreach, track KPIs, and keep teams aligned.
             </p>
           </div>
 
@@ -183,7 +181,7 @@ export default function SkillsTools() {
               gap: "28px",
             }}
           >
-            {/* Card 1: BI & Data Analytics */}
+            {/* Card 1: Growth & Marketing */}
             <div
               className="editorial-card"
               style={{
@@ -207,14 +205,14 @@ export default function SkillsTools() {
                   }}
                 >
                   <h3 style={{ fontSize: "1.28rem", fontWeight: 700 }}>
-                    Analytics &amp; BI
+                    Growth &amp; Marketing
                   </h3>
                   <span
                     style={{
                       fontSize: "0.78rem",
                       fontWeight: 700,
-                      background: "var(--accent-amber-bg)",
-                      color: "#B45309",
+                      background: "var(--accent-coral-bg)",
+                      color: "#C2410C",
                       padding: "4px 10px",
                       borderRadius: "var(--radius-full)",
                     }}
@@ -225,46 +223,46 @@ export default function SkillsTools() {
 
                 <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
                   <div style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-color)", borderRadius: "var(--radius-md)", padding: "14px 18px", display: "flex", alignItems: "flex-start", gap: "14px" }}>
-                    <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#FFFBEB", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)", color: "#B45309" }}>
-                      BI
+                    <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#E6F6F4", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)", color: "#0F766E" }}>
+                      SO
                     </div>
                     <div style={{ flex: 1 }}>
                       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
-                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>Power BI</h4>
-                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>Dashboards</span>
+                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>Stakeholder Outreach</h4>
+                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>SPOC</span>
                       </div>
                       <p style={{ fontSize: "0.84rem", color: "var(--text-secondary)", marginTop: "4px", lineHeight: 1.45 }}>
-                        Interactive HR &amp; outreach KPI dashboards, visual reporting &amp; trend summaries
+                        High-volume client, vendor, and campus communication with rapid follow-through
+                      </p>
+                    </div>
+                  </div>
+
+                  <div style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-color)", borderRadius: "var(--radius-md)", padding: "14px 18px", display: "flex", alignItems: "flex-start", gap: "14px" }}>
+                    <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#FFF3EB", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)", color: "#C2410C" }}>
+                      CF
+                    </div>
+                    <div style={{ flex: 1 }}>
+                      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
+                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>Feedback Analysis</h4>
+                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>Campaigns</span>
+                      </div>
+                      <p style={{ fontSize: "0.84rem", color: "var(--text-secondary)", marginTop: "4px", lineHeight: 1.45 }}>
+                        Turning user insights and complaints into root-cause fixes and higher conversion
                       </p>
                     </div>
                   </div>
 
                   <div style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-color)", borderRadius: "var(--radius-md)", padding: "14px 18px", display: "flex", alignItems: "flex-start", gap: "14px" }}>
                     <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#ECFDF5", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)", color: "#047857" }}>
-                      XL
+                      WC
                     </div>
                     <div style={{ flex: 1 }}>
                       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
-                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>MS Excel</h4>
-                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>Analysis</span>
+                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>Written Communication</h4>
+                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>Clarity</span>
                       </div>
                       <p style={{ fontSize: "0.84rem", color: "var(--text-secondary)", marginTop: "4px", lineHeight: 1.45 }}>
-                        Survey analysis, 150+ entry trackers, structured filtering &amp; weekly reports
-                      </p>
-                    </div>
-                  </div>
-
-                  <div style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-color)", borderRadius: "var(--radius-md)", padding: "14px 18px", display: "flex", alignItems: "flex-start", gap: "14px" }}>
-                    <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#EFF6FF", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)", color: "#1D4ED8" }}>
-                      TB
-                    </div>
-                    <div style={{ flex: 1 }}>
-                      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
-                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>Tableau</h4>
-                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>Visuals</span>
-                      </div>
-                      <p style={{ fontSize: "0.84rem", color: "var(--text-secondary)", marginTop: "4px", lineHeight: 1.45 }}>
-                        Data storytelling, metric comparisons &amp; stakeholder-ready visual charts
+                        Structured leadership summaries, crisp outreach copy, and audit documentation
                       </p>
                     </div>
                   </div>
@@ -272,7 +270,7 @@ export default function SkillsTools() {
               </div>
             </div>
 
-            {/* Card 2: MS Office & Documentation */}
+            {/* Card 2: MS Office & Reporting */}
             <div
               className="editorial-card"
               style={{
@@ -308,29 +306,29 @@ export default function SkillsTools() {
                       borderRadius: "var(--radius-full)",
                     }}
                   >
-                    3 Suites
+                    Data Stack
                   </span>
                 </div>
 
                 <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
                   <div style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-color)", borderRadius: "var(--radius-md)", padding: "14px 18px", display: "flex", alignItems: "flex-start", gap: "14px" }}>
-                    <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#FFFFFF", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)" }}>
-                      W
+                    <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#ECFDF5", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)", color: "#047857" }}>
+                      XL
                     </div>
                     <div style={{ flex: 1 }}>
                       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
-                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>MS Word</h4>
-                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>Docs</span>
+                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>MS Excel</h4>
+                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>KPIs</span>
                       </div>
                       <p style={{ fontSize: "0.84rem", color: "var(--text-secondary)", marginTop: "4px", lineHeight: 1.45 }}>
-                        Market research briefs, HR reports, SOPs &amp; weekly outreach summaries
+                        Weekly &amp; monthly KPI reporting from daily records, fulfillment speed &amp; conversion tracking
                       </p>
                     </div>
                   </div>
 
                   <div style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-color)", borderRadius: "var(--radius-md)", padding: "14px 18px", display: "flex", alignItems: "flex-start", gap: "14px" }}>
-                    <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#FFFFFF", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)" }}>
-                      P
+                    <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#FFF3EB", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)", color: "#C2410C" }}>
+                      PP
                     </div>
                     <div style={{ flex: 1 }}>
                       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
@@ -338,22 +336,22 @@ export default function SkillsTools() {
                         <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>Decks</span>
                       </div>
                       <p style={{ fontSize: "0.84rem", color: "var(--text-secondary)", marginTop: "4px", lineHeight: 1.45 }}>
-                        Presenting employee perception findings, benefits insights &amp; team reviews
+                        Executive KPI briefings, operational reviews, and stakeholder presentations
                       </p>
                     </div>
                   </div>
 
                   <div style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-color)", borderRadius: "var(--radius-md)", padding: "14px 18px", display: "flex", alignItems: "flex-start", gap: "14px" }}>
-                    <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#FFFFFF", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)" }}>
-                      TR
+                    <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#E6F6F4", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)", color: "#0F766E" }}>
+                      WD
                     </div>
                     <div style={{ flex: 1 }}>
                       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
-                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>HR &amp; Lead Trackers</h4>
-                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>Workflow</span>
+                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>MS Word</h4>
+                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>SOPs</span>
                       </div>
                       <p style={{ fontSize: "0.84rem", color: "var(--text-secondary)", marginTop: "4px", lineHeight: 1.45 }}>
-                        Confidential contact databases, follow-up pipelines &amp; 30% faster lookup
+                        Audit-clean shipment documentation, process playbooks, and compliance logs
                       </p>
                     </div>
                   </div>
@@ -361,7 +359,7 @@ export default function SkillsTools() {
               </div>
             </div>
 
-            {/* Card 3: HR & Business Operations */}
+            {/* Card 3: Working Style */}
             <div
               className="editorial-card"
               style={{
@@ -385,7 +383,7 @@ export default function SkillsTools() {
                   }}
                 >
                   <h3 style={{ fontSize: "1.28rem", fontWeight: 700 }}>
-                    HR &amp; Outreach Ops
+                    Working Style
                   </h3>
                   <span
                     style={{
@@ -397,52 +395,52 @@ export default function SkillsTools() {
                       borderRadius: "var(--radius-full)",
                     }}
                   >
-                    People Ops
+                    Execution
                   </span>
                 </div>
 
                 <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
                   <div style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-color)", borderRadius: "var(--radius-md)", padding: "14px 18px", display: "flex", alignItems: "flex-start", gap: "14px" }}>
                     <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#FFFFFF", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)" }}>
-                      HR
+                      PS
                     </div>
                     <div style={{ flex: 1 }}>
                       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
-                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>Recruitment Sourcing</h4>
-                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>Screening</span>
+                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>Problem-Solving</h4>
+                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>RCA</span>
                       </div>
                       <p style={{ fontSize: "0.84rem", color: "var(--text-secondary)", marginTop: "4px", lineHeight: 1.45 }}>
-                        Prospective screening, interview-style calls &amp; stakeholder coordination
+                        Tracing root causes behind recurring bottlenecks and driving team-wide fixes
                       </p>
                     </div>
                   </div>
 
                   <div style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-color)", borderRadius: "var(--radius-md)", padding: "14px 18px", display: "flex", alignItems: "flex-start", gap: "14px" }}>
                     <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#FFFFFF", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)" }}>
-                      EE
+                      AL
                     </div>
                     <div style={{ flex: 1 }}>
                       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
-                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>Employee Engagement</h4>
-                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>Surveys</span>
+                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>Active Listening</h4>
+                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>Empathy</span>
                       </div>
                       <p style={{ fontSize: "0.84rem", color: "var(--text-secondary)", marginTop: "4px", lineHeight: 1.45 }}>
-                        Confidential employee surveys, allowance perception &amp; onboarding mentoring
+                        Translating client, vendor, and user pain points into actionable improvements
                       </p>
                     </div>
                   </div>
 
                   <div style={{ background: "var(--bg-canvas)", border: "1px solid var(--border-color)", borderRadius: "var(--radius-md)", padding: "14px 18px", display: "flex", alignItems: "flex-start", gap: "14px" }}>
                     <div style={{ width: "36px", height: "36px", borderRadius: "8px", backgroundColor: "#FFFFFF", border: "1.5px solid var(--border-dark)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, fontWeight: 800, fontSize: "0.82rem", boxShadow: "var(--shadow-pop-sm)" }}>
-                      DM
+                      PP
                     </div>
                     <div style={{ flex: 1 }}>
                       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
-                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>Digital Marketing</h4>
-                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>Certified</span>
+                        <h4 style={{ fontSize: "0.98rem", fontWeight: 700 }}>Patience Under Pressure</h4>
+                        <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", background: "#FFFFFF", padding: "2px 6px", borderRadius: "4px", border: "1px solid var(--border-color)" }}>Ops</span>
                       </div>
                       <p style={{ fontSize: "0.84rem", color: "var(--text-secondary)", marginTop: "4px", lineHeight: 1.45 }}>
-                        Google Digital Garage certified; market research &amp; customer outreach
+                        Steady coordination across fast-moving daily queues and tight operational SLAs
                       </p>
                     </div>
                   </div>

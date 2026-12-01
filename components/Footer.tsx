@@ -13,7 +13,7 @@ export default function Footer() {
       style={{
         backgroundColor: "var(--bg-dark)",
         color: "#ffffff",
-        borderTop: "2px solid #232834",
+        borderTop: "2px solid #202C32",
         padding: "60px 0 36px 0",
       }}
     >
@@ -26,7 +26,7 @@ export default function Footer() {
             flexWrap: "wrap",
             gap: "36px",
             paddingBottom: "48px",
-            borderBottom: "1px solid #262C38",
+            borderBottom: "1px solid #233037",
           }}
         >
           {/* Bio Column */}
@@ -38,7 +38,7 @@ export default function Footer() {
                   height: "44px",
                   borderRadius: "12px",
                   border: "2px solid var(--accent-primary)",
-                  backgroundColor: "#191D26",
+                  backgroundColor: "#172024",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
@@ -49,20 +49,20 @@ export default function Footer() {
                   flexShrink: 0,
                 }}
               >
-                PB
+                AK
               </div>
               <div>
                 <h3 style={{ fontSize: "1.2rem", fontWeight: 700, color: "#ffffff" }}>
-                  Pranav Bakshi
+                  Aditya Kumar
                 </h3>
-                <p style={{ fontSize: "0.8rem", color: "#A3AAC0" }}>
-                  MBA Candidate • HR Operations &amp; Analytics
+                <p style={{ fontSize: "0.8rem", color: "#A6B4BD" }}>
+                  MBA Candidate • Growth, Marketing &amp; Operations
                 </p>
               </div>
             </div>
 
-            <p style={{ fontSize: "0.92rem", color: "#949CB3", lineHeight: 1.6 }}>
-              Seeking HR Intern opportunities in technology-driven environments. Experienced in recruitment sourcing, 5-intern team leadership, MS Excel reporting, and Power BI analytics.
+            <p style={{ fontSize: "0.92rem", color: "#93A3AC", lineHeight: 1.6 }}>
+              BBA graduate and MBA candidate (LPU &apos;28) with 2 years at IndiGo Cargo Operations. Combining stakeholder outreach, Excel KPI reporting, and customer feedback analysis to drive growth.
             </p>
           </div>
 
@@ -79,7 +79,7 @@ export default function Footer() {
                   flexDirection: "column",
                   gap: "10px",
                   fontSize: "0.88rem",
-                  color: "#A3AAC0",
+                  color: "#A6B4BD",
                 }}
               >
                 <li>
@@ -92,7 +92,7 @@ export default function Footer() {
                   <a href="#skills">Skills &amp; Tools</a>
                 </li>
                 <li>
-                  <a href="#projects">Projects</a>
+                  <a href="#projects">Impact</a>
                 </li>
                 <li>
                   <a href="#education">Education</a>
@@ -111,12 +111,12 @@ export default function Footer() {
                   flexDirection: "column",
                   gap: "10px",
                   fontSize: "0.88rem",
-                  color: "#A3AAC0",
+                  color: "#A6B4BD",
                 }}
               >
                 <li>
                   <a
-                    href="https://www.linkedin.com/in/pranav-bakshi-8a260027b"
+                    href="https://www.linkedin.com/in/adityakumar1205"
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{ display: "flex", alignItems: "center", gap: "6px" }}
@@ -126,7 +126,7 @@ export default function Footer() {
                       height="14"
                       viewBox="0 0 24 24"
                       fill="none"
-                      stroke="#60A5FA"
+                      stroke="#5EEAD4"
                       strokeWidth="2"
                       strokeLinecap="round"
                       strokeLinejoin="round"
@@ -140,25 +140,25 @@ export default function Footer() {
                 </li>
                 <li>
                   <a
-                    href="mailto:pranavbakshi7@gmail.com"
+                    href="mailto:mailaditya1205@gmail.com"
                     style={{ display: "flex", alignItems: "center", gap: "6px" }}
                   >
-                    <Mail size={14} color="#60A5FA" />
-                    <span>pranavbakshi7@gmail.com</span>
+                    <Mail size={14} color="#5EEAD4" />
+                    <span>mailaditya1205@gmail.com</span>
                   </a>
                 </li>
                 <li>
                   <a
-                    href="tel:+916360103943"
+                    href="tel:+919580072770"
                     style={{ display: "flex", alignItems: "center", gap: "6px" }}
                   >
                     <Phone size={14} color="#34D399" />
-                    <span>+91 6360103943</span>
+                    <span>+91-9580072770</span>
                   </a>
                 </li>
                 <li style={{ display: "flex", alignItems: "center", gap: "6px" }}>
-                  <MapPin size={14} color="#F59E0B" />
-                  <span>Bangalore, KA</span>
+                  <MapPin size={14} color="#FB923C" />
+                  <span>Delhi, India</span>
                 </li>
               </ul>
             </div>
@@ -172,9 +172,9 @@ export default function Footer() {
                 width: "48px",
                 height: "48px",
                 borderRadius: "50%",
-                background: "#1E2430",
+                background: "#172024",
                 color: "#ffffff",
-                border: "1.5px solid #353D4F",
+                border: "1.5px solid #2D3B42",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
@@ -198,11 +198,11 @@ export default function Footer() {
             gap: "14px",
             marginTop: "24px",
             fontSize: "0.82rem",
-            color: "#7B8191",
+            color: "#7C8A94",
           }}
         >
-          <div>© {new Date().getFullYear()} Pranav Bakshi. All rights reserved.</div>
-          <div>HR Operations, Recruitment &amp; Analytics Portfolio • Bangalore, KA</div>
+          <div>© {new Date().getFullYear()} Aditya Kumar. All rights reserved.</div>
+          <div>Growth, Marketing &amp; Operations Portfolio • Delhi</div>
         </div>
       </div>
     </footer>

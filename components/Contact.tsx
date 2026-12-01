@@ -10,7 +10,7 @@ interface ContactProps {
 export default function Contact({ onShowToast }: ContactProps) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
-  const [opportunity, setOpportunity] = useState("HR Intern Role");
+  const [opportunity, setOpportunity] = useState("Growth & Marketing Role");
   const [message, setMessage] = useState("");
   const [submitting, setSubmitting] = useState(false);
 
@@ -26,7 +26,7 @@ export default function Contact({ onShowToast }: ContactProps) {
     const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nInterest: ${opportunity}\n\n${message}`);
     setTimeout(() => {
       setSubmitting(false);
-      window.location.href = `mailto:pranavbakshi7@gmail.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:mailaditya1205@gmail.com?subject=${subject}&body=${body}`;
       setName("");
       setEmail("");
       setMessage("");
@@ -56,17 +56,17 @@ export default function Contact({ onShowToast }: ContactProps) {
               fontSize: "clamp(2.4rem, 5vw, 4rem)",
               fontWeight: 700,
               letterSpacing: "-0.04em",
-              maxWidth: "820px",
+              maxWidth: "840px",
               margin: "0 auto 16px auto",
               lineHeight: 1.15,
             }}
           >
-            Ready to support your{" "}
-            <span style={{ color: "var(--accent-primary)" }}>HR &amp; Operations</span> team.
+            Ready to drive{" "}
+            <span style={{ color: "var(--accent-primary)" }}>Growth, Marketing</span> &amp; Ops.
           </h2>
 
           <p className="section-subtitle" style={{ margin: "0 auto", textAlign: "center" }}>
-            Open for HR Intern opportunities, recruitment sourcing, employee engagement initiatives, and Excel / Power BI reporting roles in Bangalore or remote.
+            Open to Growth &amp; Marketing roles, campus &amp; stakeholder outreach, performance reporting in Excel, and cross-functional operations opportunities.
           </p>
         </div>
 
@@ -117,16 +117,16 @@ export default function Contact({ onShowToast }: ContactProps) {
                     DIRECT EMAIL
                   </div>
                   <a
-                    href="mailto:pranavbakshi7@gmail.com"
+                    href="mailto:mailaditya1205@gmail.com"
                     style={{ fontSize: "1.02rem", fontWeight: 700, color: "var(--text-primary)" }}
                   >
-                    pranavbakshi7@gmail.com
+                    mailaditya1205@gmail.com
                   </a>
                 </div>
               </div>
 
               <button
-                onClick={() => handleCopy("pranavbakshi7@gmail.com", "Email")}
+                onClick={() => handleCopy("mailaditya1205@gmail.com", "Email")}
                 className="btn-outline"
                 style={{ padding: "8px 16px", fontSize: "0.85rem" }}
               >
@@ -170,17 +170,17 @@ export default function Contact({ onShowToast }: ContactProps) {
                     PHONE &amp; WHATSAPP
                   </div>
                   <a
-                    href="tel:+916360103943"
+                    href="tel:+919580072770"
                     style={{ fontSize: "1.02rem", fontWeight: 700, color: "var(--text-primary)" }}
                   >
-                    +91 6360103943
+                    +91-9580072770
                   </a>
                 </div>
               </div>
 
               <div style={{ display: "flex", gap: "8px" }}>
                 <a
-                  href="https://wa.me/916360103943"
+                  href="https://wa.me/919580072770"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-primary"
@@ -196,7 +196,7 @@ export default function Contact({ onShowToast }: ContactProps) {
                   <span>WhatsApp</span>
                 </a>
                 <button
-                  onClick={() => handleCopy("6360103943", "Phone number")}
+                  onClick={() => handleCopy("+91-9580072770", "Phone number")}
                   className="btn-outline"
                   style={{ padding: "8px 14px", fontSize: "0.85rem" }}
                   aria-label="Copy phone number"
@@ -227,7 +227,7 @@ export default function Contact({ onShowToast }: ContactProps) {
                     height: "48px",
                     borderRadius: "12px",
                     background: "var(--accent-primary-light)",
-                    color: "#0077B5",
+                    color: "#0F766E",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -239,7 +239,7 @@ export default function Contact({ onShowToast }: ContactProps) {
                     height="24"
                     viewBox="0 0 24 24"
                     fill="none"
-                    stroke="#0077B5"
+                    stroke="#0F766E"
                     strokeWidth="2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -254,13 +254,13 @@ export default function Contact({ onShowToast }: ContactProps) {
                     LINKEDIN PROFILE
                   </div>
                   <div style={{ fontSize: "1.02rem", fontWeight: 700 }}>
-                    Pranav Bakshi
+                    Aditya Kumar
                   </div>
                 </div>
               </div>
 
               <a
-                href="https://www.linkedin.com/in/pranav-bakshi-8a260027b"
+                href="https://www.linkedin.com/in/adityakumar1205"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-dark"
@@ -285,7 +285,7 @@ export default function Contact({ onShowToast }: ContactProps) {
             >
               <Clock size={20} color="var(--accent-primary)" style={{ flexShrink: 0 }} />
               <div style={{ fontSize: "0.88rem", color: "var(--text-secondary)" }}>
-                <strong style={{ color: "var(--text-primary)" }}>Location &amp; Availability:</strong> Based in Bangalore, KA — actively seeking HR Intern and HR Operations opportunities.
+                <strong style={{ color: "var(--text-primary)" }}>Location &amp; Focus:</strong> Based in Delhi — pursuing MBA (2028) at LPU and open to Growth, Marketing &amp; Operations roles.
               </div>
             </div>
           </div>
@@ -304,7 +304,7 @@ export default function Contact({ onShowToast }: ContactProps) {
                 Send a Direct Message
               </h3>
               <p style={{ fontSize: "0.9rem", color: "var(--text-muted)", marginBottom: "24px" }}>
-                Interested in discussing an HR Intern role or analytics project? Reach out below.
+                Want to discuss a Growth &amp; Marketing role, campaign outreach, or operations opportunity? Reach out below.
               </p>
 
               <div style={{ marginBottom: "18px" }}>
@@ -322,7 +322,7 @@ export default function Contact({ onShowToast }: ContactProps) {
                 <input
                   type="text"
                   required
-                  placeholder="e.g. Ananya Rao"
+                  placeholder="e.g. Rohan Sharma"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   style={{
@@ -395,10 +395,10 @@ export default function Contact({ onShowToast }: ContactProps) {
                     outline: "none",
                   }}
                 >
-                  <option value="HR Intern Role">HR Intern Role</option>
-                  <option value="HR Operations & Reporting">HR Operations &amp; Reporting</option>
-                  <option value="Recruitment Sourcing & Coordination">Recruitment Sourcing &amp; Coordination</option>
-                  <option value="Power BI & Excel Analytics">Power BI &amp; Excel Analytics</option>
+                  <option value="Growth & Marketing Role">Growth &amp; Marketing Role</option>
+                  <option value="Stakeholder Outreach & Campaigns">Stakeholder Outreach &amp; Campaigns</option>
+                  <option value="Operations & KPI Reporting">Operations &amp; KPI Reporting</option>
+                  <option value="Student & Community Growth">Student &amp; Community Growth</option>
                   <option value="Other Collaboration">Other Collaboration</option>
                 </select>
               </div>
@@ -418,7 +418,7 @@ export default function Contact({ onShowToast }: ContactProps) {
                 <textarea
                   rows={4}
                   required
-                  placeholder="Share role details, interview schedule, or team requirements..."
+                  placeholder="Share role details, campaign goals, or interview schedule..."
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   style={{

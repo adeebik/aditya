@@ -1,11 +1,19 @@
 "use client";
 
 import React from "react";
-import { Award, ExternalLink, FileText } from "lucide-react";
+import { Award, ExternalLink, FileText, BookOpen } from "lucide-react";
 
 interface EducationAccoladesProps {
   onOpenResume: () => void;
 }
+
+const bbaCoursework = [
+  "Marketing Management",
+  "Business Communication",
+  "Information Technology for Business",
+  "Financial Accounting",
+  "Principles of Management",
+];
 
 export default function EducationAccolades({ onOpenResume }: EducationAccoladesProps) {
   return (
@@ -18,7 +26,7 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
             gap: "50px",
           }}
         >
-          {/* Left: Education & Certification */}
+          {/* Left: Education */}
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "32px" }}>
               <h2 className="section-title" style={{ marginBottom: 0 }}>
@@ -26,7 +34,7 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
               </h2>
             </div>
 
-            <div style={{ display: "flex", flexDirection: "column", gap: "20px", marginBottom: "44px" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
               {/* MBA */}
               <div className="editorial-card" style={{ padding: "24px 28px" }}>
                 <div
@@ -65,7 +73,7 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
                         marginTop: "2px",
                       }}
                     >
-                      Master of Business Administration (General)
+                      Master of Business Administration (MBA)
                     </p>
                   </div>
 
@@ -73,16 +81,16 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
                     <div
                       style={{
                         display: "inline-block",
-                        background: "var(--accent-amber-bg)",
-                        color: "#B45309",
-                        border: "1px solid var(--accent-amber)",
+                        background: "var(--accent-coral-bg)",
+                        color: "#C2410C",
+                        border: "1px solid var(--accent-coral)",
                         fontSize: "0.82rem",
                         fontWeight: 700,
                         padding: "4px 10px",
                         borderRadius: "8px",
                       }}
                     >
-                      In Progress
+                      Pursuing • 2028
                     </div>
                   </div>
                 </div>
@@ -126,7 +134,7 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
                         marginTop: "2px",
                       }}
                     >
-                      Bachelor of Business Administration (General)
+                      Bachelor of Business Administration (BBA)
                     </p>
                   </div>
 
@@ -143,80 +151,102 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
                         borderRadius: "8px",
                       }}
                     >
-                      Graduated 2023
+                      3 Years
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
 
-            {/* Certifications */}
-            <div>
-              <h3 style={{ fontSize: "1.35rem", fontWeight: 700, marginBottom: "16px" }}>
-                Certifications
-              </h3>
-              <div
-                style={{
-                  background: "#FFFFFF",
-                  border: "2px solid var(--border-dark)",
-                  borderRadius: "var(--radius-md)",
-                  padding: "20px 22px",
-                  display: "flex",
-                  justifyContent: "space-between",
-                  alignItems: "center",
-                  flexWrap: "wrap",
-                  gap: "14px",
-                  boxShadow: "var(--shadow-pop-sm)",
-                }}
-              >
-                <div>
-                  <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "6px" }}>
+                <div style={{ marginTop: "14px", paddingTop: "14px", borderTop: "1px dashed var(--border-color)" }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "0.8rem", fontWeight: 700, color: "var(--text-muted)", marginBottom: "8px" }}>
+                    <BookOpen size={14} color="#0F766E" />
+                    <span>Relevant Coursework</span>
+                  </div>
+                  <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
+                    {bbaCoursework.map((course) => (
+                      <span
+                        key={course}
+                        style={{
+                          fontSize: "0.76rem",
+                          fontWeight: 600,
+                          background: "var(--bg-canvas)",
+                          color: "var(--text-primary)",
+                          border: "1px solid var(--border-color)",
+                          padding: "4px 10px",
+                          borderRadius: "var(--radius-full)",
+                        }}
+                      >
+                        {course}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              {/* Senior Secondary */}
+              <div className="editorial-card" style={{ padding: "24px 28px" }}>
+                <div
+                  style={{
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "flex-start",
+                    flexWrap: "wrap",
+                    gap: "10px",
+                  }}
+                >
+                  <div>
                     <span
                       style={{
-                        fontSize: "0.74rem",
-                        fontWeight: 700,
-                        color: "var(--accent-primary)",
+                        display: "inline-block",
                         background: "var(--accent-primary-light)",
-                        padding: "2px 8px",
-                        borderRadius: "4px",
+                        color: "var(--accent-primary)",
+                        fontSize: "0.76rem",
+                        fontWeight: 700,
+                        padding: "3px 12px",
+                        borderRadius: "var(--radius-full)",
+                        marginBottom: "8px",
+                        letterSpacing: "0.02em",
                       }}
                     >
-                      Digital Marketing
+                      Senior Secondary
                     </span>
-                    <span style={{ fontSize: "0.78rem", color: "var(--text-muted)", fontWeight: 600 }}>
-                      Aug 2023
-                    </span>
+                    <h3 style={{ fontSize: "1.18rem", fontWeight: 700 }}>
+                      Mount Litera Zee School
+                    </h3>
+                    <p
+                      style={{
+                        fontSize: "0.92rem",
+                        color: "var(--text-secondary)",
+                        fontWeight: 600,
+                        marginTop: "2px",
+                      }}
+                    >
+                      Science Stream (Physics, Chemistry, Mathematics)
+                    </p>
                   </div>
-                  <h4 style={{ fontSize: "1.05rem", fontWeight: 700 }}>
-                    Fundamentals of Digital Marketing
-                  </h4>
-                  <p style={{ fontSize: "0.85rem", color: "var(--text-secondary)", marginTop: "2px" }}>
-                    Google Digital Garage
-                  </p>
-                </div>
 
-                <button
-                  onClick={onOpenResume}
-                  className="btn-outline"
-                  style={{ padding: "8px 16px", fontSize: "0.84rem" }}
-                >
-                  <FileText size={14} />
-                  <span>View in Resume</span>
-                </button>
+                  <button
+                    onClick={onOpenResume}
+                    className="btn-outline"
+                    style={{ padding: "8px 16px", fontSize: "0.84rem" }}
+                  >
+                    <FileText size={14} />
+                    <span>Resume</span>
+                  </button>
+                </div>
               </div>
             </div>
           </div>
 
-          {/* Right: Leadership Highlights & LinkedIn Card */}
+          {/* Right: Core Strengths & LinkedIn Card */}
           <div>
             <div style={{ marginBottom: "32px" }}>
               <h2 className="section-title" style={{ marginBottom: 0 }}>
-                highlights<span className="dot">.</span>
+                strengths<span className="dot">.</span>
               </h2>
             </div>
 
             <div style={{ display: "flex", flexDirection: "column", gap: "16px", marginBottom: "36px" }}>
-              {/* Team Leadership */}
+              {/* Resolution Speed */}
               <div
                 style={{
                   background: "#FFFFFF",
@@ -256,7 +286,7 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
                     }}
                   >
                     <h4 style={{ fontSize: "1.02rem", fontWeight: 700 }}>
-                      Team Leader — 5 Interns
+                      Single Point of Contact (SPOC)
                     </h4>
                     <span
                       style={{
@@ -268,19 +298,19 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
                         borderRadius: "var(--radius-full)",
                       }}
                     >
-                      +20% On-Time
+                      Hours → Minutes
                     </span>
                   </div>
                   <p style={{ fontSize: "0.85rem", color: "var(--text-muted)", fontWeight: 600 }}>
-                    InternzValley • Goal Setting &amp; Weekly Monitoring
+                    IndiGo • Clients, Vendors &amp; Internal Teams
                   </p>
                   <p style={{ fontSize: "0.9rem", color: "var(--text-secondary)", marginTop: "6px", lineHeight: 1.5 }}>
-                    Directed task delegation and weekly performance reviews, improving on-time task completion across the team by 20%.
+                    Handled daily high-volume requests across stakeholders, cutting turnaround from hours to minutes with calm follow-through.
                   </p>
                 </div>
               </div>
 
-              {/* Training & Onboarding */}
+              {/* Root-Cause Fixing */}
               <div
                 style={{
                   background: "#FFFFFF",
@@ -298,8 +328,8 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
                     width: "44px",
                     height: "44px",
                     borderRadius: "12px",
-                    backgroundColor: "var(--accent-amber-bg)",
-                    color: "#B45309",
+                    backgroundColor: "var(--accent-coral-bg)",
+                    color: "#C2410C",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -320,31 +350,31 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
                     }}
                   >
                     <h4 style={{ fontSize: "1.02rem", fontWeight: 700 }}>
-                      30+ Hours Structured Training &amp; Mentoring
+                      Root-Cause Fixer &amp; Team Alignment
                     </h4>
                     <span
                       style={{
                         fontSize: "0.78rem",
                         fontWeight: 700,
-                        color: "#B45309",
-                        background: "var(--accent-amber-bg)",
+                        color: "#C2410C",
+                        background: "var(--accent-coral-bg)",
                         padding: "2px 8px",
                         borderRadius: "var(--radius-full)",
                       }}
                     >
-                      3 Mentored
+                      First 6 Months
                     </span>
                   </div>
                   <p style={{ fontSize: "0.85rem", color: "var(--text-muted)", fontWeight: 600 }}>
-                    Onboarding &amp; Business Development Methodologies
+                    Process Gaps • Cross-Functional Execution
                   </p>
                   <p style={{ fontSize: "0.9rem", color: "var(--text-secondary)", marginTop: "6px", lineHeight: 1.5 }}>
-                    Applied 30+ hours of structured training directly to onboarding and mentoring 3 new team members.
+                    Traced recurring delays and complaints back to root causes and got teammates aligned to ship lasting operational fixes.
                   </p>
                 </div>
               </div>
 
-              {/* Confidentiality & Process Efficiency */}
+              {/* Audit-Clean & Excel */}
               <div
                 style={{
                   background: "#FFFFFF",
@@ -384,7 +414,7 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
                     }}
                   >
                     <h4 style={{ fontSize: "1.02rem", fontWeight: 700 }}>
-                      Confidential Survey &amp; Tracker Accuracy
+                      Excel KPI Reporting &amp; Zero-Error Audits
                     </h4>
                     <span
                       style={{
@@ -396,14 +426,14 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
                         borderRadius: "var(--radius-full)",
                       }}
                     >
-                      -30% Search Time
+                      0 Findings
                     </span>
                   </div>
                   <p style={{ fontSize: "0.85rem", color: "var(--text-muted)", fontWeight: 600 }}>
-                    South Indian Bank &amp; InternzValley
+                    Daily Operational Data • Leadership Visibility
                   </p>
                   <p style={{ fontSize: "0.9rem", color: "var(--text-secondary)", marginTop: "6px", lineHeight: 1.5 }}>
-                    Upheld strict confidentiality across 30+ employee survey responses and 150+ contact tracker records.
+                    Built weekly and monthly Excel KPI reports on productivity and supply chain speed while maintaining 100% audit compliance.
                   </p>
                 </div>
               </div>
@@ -438,12 +468,12 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
                   Let&apos;s Connect on LinkedIn
                 </div>
                 <p style={{ fontSize: "0.88rem", color: "var(--text-secondary)", marginTop: "4px" }}>
-                  Explore my academic journey, HR projects &amp; professional updates.
+                  Follow my MBA journey, growth &amp; marketing projects, and experience.
                 </p>
               </div>
 
               <a
-                href="https://www.linkedin.com/in/pranav-bakshi-8a260027b"
+                href="https://www.linkedin.com/in/adityakumar1205"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-dark"
@@ -459,7 +489,7 @@ export default function EducationAccolades({ onOpenResume }: EducationAccoladesP
                   height="18"
                   viewBox="0 0 24 24"
                   fill="none"
-                  stroke="#60A5FA"
+                  stroke="#5EEAD4"
                   strokeWidth="2"
                   strokeLinecap="round"
                   strokeLinejoin="round"

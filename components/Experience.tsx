@@ -18,34 +18,33 @@ interface ExpItem {
 
 const experiences: ExpItem[] = [
   {
-    id: "internzvalley",
-    initials: "IV",
-    badgeBg: "#2563EB",
-    role: "Business Development Intern & Team Leader",
-    company: "InternzValley",
-    location: "Bangalore, KA",
-    period: "Sep 2023 – Mar 2024",
+    id: "indigo-cargo",
+    initials: "6E",
+    badgeBg: "#0F766E",
+    role: "Executive, Cargo Operations",
+    company: "IndiGo",
+    location: "Delhi",
+    period: "January 2024 – February 2026",
     kpis: [
-      { value: "5", label: "Interns Led" },
-      { value: "+20%", label: "On-Time Tasks" },
-      { value: "120+", label: "Leads Sourced" },
-      { value: "-30%", label: "Search Time" },
+      { value: "2+ Yrs", label: "Operations Tenure" },
+      { value: "Hrs → Mins", label: "Resolution Speed" },
+      { value: "6 Mos", label: "Delay Root-Cause Fix" },
+      { value: "0", label: "Audit Findings" },
     ],
     bullets: [
-      "Led a team of 5 interns through goal setting, task delegation, and weekly performance monitoring, improving on-time task completion by 20%.",
-      "Sourced and screened 120+ prospective leads, then coordinated interview-style follow-ups and candidate follow-ups with 80+ contacts across internal and external stakeholders.",
-      "Maintained and updated lead records and trackers for 150+ entries, keeping confidentiality of contact information and cutting record-search time by 30%.",
-      "Prepared weekly reports and documentation on market research findings for 40+ target accounts, supporting management decisions on outreach priorities.",
-      "Completed 30+ hours of structured training in business development methodologies and applied it to onboarding and mentoring 3 new team members.",
+      "Cut average issue-resolution time from hours to minutes across high-volume daily client and vendor requests, serving as the single point of contact between clients, vendors, and internal teams.",
+      "Reduced recurring operational delays and client complaints within the first 6 months by tracing root causes and rallying teammates to implement lasting fixes.",
+      "Delivered weekly and monthly operational KPI reports to leadership—built in MS Excel from daily operational records—to track productivity, order fulfillment time, and supply chain speed.",
+      "Kept all shipments 100% audit-clean (zero compliance findings) by owning documentation and data accuracy end to end.",
     ],
     tags: [
-      "Team Leadership",
-      "Recruitment Sourcing",
-      "Stakeholder Follow-Ups",
-      "MS Excel Trackers",
-      "Confidential Records",
-      "Market Research",
-      "Onboarding & Mentoring",
+      "Stakeholder Communication",
+      "Root-Cause Analysis",
+      "Excel KPI Reporting",
+      "Cross-Functional Ops",
+      "Audit Compliance",
+      "Supply Chain Speed",
+      "Process Improvement",
     ],
   },
 ];
@@ -120,7 +119,7 @@ export default function Experience({ onOpenResume }: ExperienceProps) {
                     justifyContent: "center",
                     fontFamily: "var(--font-heading)",
                     fontWeight: 700,
-                    fontSize: "0.85rem",
+                    fontSize: "0.82rem",
                     boxShadow: "0 4px 10px rgba(0,0,0,0.15)",
                     border: "2px solid #ffffff",
                     zIndex: 2,
@@ -149,7 +148,7 @@ export default function Experience({ onOpenResume }: ExperienceProps) {
                     }}
                   >
                     <div>
-                      <h3 style={{ fontSize: "1.3rem", fontWeight: 700, color: "var(--text-primary)" }}>
+                      <h3 style={{ fontSize: "1.32rem", fontWeight: 700, color: "var(--text-primary)" }}>
                         {exp.role}
                       </h3>
                       <div
@@ -157,7 +156,7 @@ export default function Experience({ onOpenResume }: ExperienceProps) {
                           display: "flex",
                           alignItems: "center",
                           gap: "8px",
-                          fontSize: "0.94rem",
+                          fontSize: "0.96rem",
                           fontWeight: 700,
                           color: "var(--accent-primary)",
                           marginTop: "4px",
@@ -185,7 +184,7 @@ export default function Experience({ onOpenResume }: ExperienceProps) {
                         color: "var(--text-primary)",
                       }}
                     >
-                      <Calendar size={13} color="#2563EB" />
+                      <Calendar size={13} color="#0F766E" />
                       <span>{exp.period}</span>
                     </div>
                   </div>
@@ -212,7 +211,7 @@ export default function Experience({ onOpenResume }: ExperienceProps) {
                         <div
                           style={{
                             fontFamily: "var(--font-heading)",
-                            fontSize: "1.35rem",
+                            fontSize: "1.3rem",
                             fontWeight: 700,
                             color: "var(--text-primary)",
                             lineHeight: 1.1,
@@ -252,7 +251,7 @@ export default function Experience({ onOpenResume }: ExperienceProps) {
                       >
                         <span
                           style={{
-                            color: exp.badgeBg,
+                            color: "var(--accent-coral)",
                             marginTop: "2px",
                             flexShrink: 0,
                             fontWeight: 900,

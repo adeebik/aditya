@@ -6,103 +6,102 @@ import { ProjectData, ProjectVisual } from "./ProjectModal";
 
 export const projectsData: ProjectData[] = [
   {
-    id: "south-indian-bank-study",
+    id: "issue-resolution-spoc",
     num: "01",
-    category: "HR Research & Excel Analytics",
-    title: "Employee Perception of Allowance Schemes",
-    subtitle: "South Indian Bank, Bengaluru • Survey Design & HR Benefits Analysis",
+    category: "Stakeholder & Client Ops",
+    title: "High-Volume Issue Resolution & Single-Point Coordination",
+    subtitle: "IndiGo Cargo Operations, Delhi • Hours-to-Minutes Turnaround",
     description:
-      "Designed and conducted an employee survey study on allowance schemes across 30+ respondents, analyzing results in MS Excel and presenting findings on HR benefits and engagement while keeping all responses strictly confidential.",
+      "Served as the single point of contact between clients, vendors, and internal operations teams—cutting average issue-resolution time from hours to minutes across high-volume daily requests.",
     fullStory: [
-      "Structured an anonymous survey questionnaire to capture employee perspectives on existing allowance schemes, perceived fairness, and overall workplace satisfaction.",
-      "Cleaned, tabulated, and analyzed responses from 30+ participants in MS Excel to surface clear patterns across benefits awareness and employee engagement.",
-      "Compiled a management-ready summary and presentation highlighting actionable insights on HR benefits while safeguarding respondent confidentiality at every stage.",
+      "Triaged urgent client and vendor escalations across daily cargo queues, replacing fragmented handoffs with clear single-owner communication.",
+      "Coordinated directly across internal teams and external vendors so bottlenecks were resolved in minutes rather than stalling for hours.",
+      "Built the responsive communication habits and stakeholder follow-through directly applicable to high-velocity growth, community outreach, and customer conversion.",
     ],
     metrics: [
-      { value: "30+", label: "Survey Respondents", arrow: true },
-      { value: "100%", label: "Response Confidentiality", arrow: true },
-      { value: "Excel", label: "Data Analysis & Charts", arrow: true },
+      { value: "Hrs → Mins", label: "Issue Resolution Time", arrow: true },
+      { value: "360°", label: "Client & Vendor SPOC", arrow: false },
+      { value: "Daily", label: "High-Volume Queue", arrow: false },
     ],
     highlights: [
-      "Survey Questionnaire Design",
-      "MS Excel Data Tabulation & Analysis",
-      "HR Benefits & Engagement Findings",
-      "Strict Respondent Confidentiality",
+      "Single Point of Contact (SPOC)",
+      "Cross-Functional Team Alignment",
+      "Rapid Escalation Turnaround",
+      "Clear Written & Verbal Updates",
     ],
-    visualType: "bank-survey",
+    visualType: "resolution-spoc",
     tags: [
-      "HR Research",
-      "Employee Engagement",
-      "MS Excel",
-      "Survey Analysis",
-      "HR Benefits",
-      "Presentation",
+      "Stakeholder Outreach",
+      "Cross-Functional Teams",
+      "Active Listening",
+      "Patience Under Pressure",
+      "Written Communication",
     ],
   },
   {
-    id: "lead-tracker-optimization",
+    id: "root-cause-audit-compliance",
     num: "02",
-    category: "HR & Operations Trackers",
-    title: "150+ Entry Contact Tracker & Follow-Up Pipeline",
-    subtitle: "InternzValley, Bangalore • Recruitment-Style Screening & Data Hygiene",
+    category: "Process & Compliance",
+    title: "Root-Cause Delay Reduction & Zero-Finding Audit Governance",
+    subtitle: "IndiGo Cargo Operations, Delhi • First 6 Months Process Fix",
     description:
-      "Maintained and updated centralized lead and stakeholder trackers for 150+ entries, safeguarding contact confidentiality and cutting record-search time by 30% while coordinating follow-ups with 80+ contacts.",
+      "Reduced recurring operational delays and client complaints within the first 6 months by tracing root causes and rallying teammates around process fixes—while keeping every shipment 100% audit-clean.",
     fullStory: [
-      "Standardized record fields and status tags across 150+ entries so team members could locate contact histories and follow-up stages without duplication.",
-      "Coordinated interview-style and candidate follow-ups with 80+ internal and external stakeholders after screening 120+ prospective leads.",
-      "Cut record-search time by 30% through disciplined tracker maintenance and strict confidentiality protocols for contact information.",
+      "Analyzed recurring complaints and delay patterns during my first 6 months to uncover underlying process gaps rather than applying temporary patches.",
+      "Partnered with teammates across shifts to standardize corrective workflows, cutting repeat escalations significantly.",
+      "Owned end-to-end shipment documentation and data accuracy, achieving zero compliance findings across all audits.",
     ],
     metrics: [
-      { value: "150+", label: "Tracker Entries Maintained", arrow: true },
-      { value: "30%", label: "Faster Record Lookup", arrow: true },
-      { value: "80+", label: "Stakeholder Follow-Ups", arrow: true },
+      { value: "6 Mos", label: "Recurring Delays Reduced", arrow: true },
+      { value: "0", label: "Audit Compliance Findings", arrow: false },
+      { value: "100%", label: "Audit-Clean Shipments", arrow: true },
     ],
     highlights: [
-      "150+ Standardized Contact Records",
-      "30% Reduction in Record-Search Time",
-      "80+ Interview-Style Follow-Ups",
-      "Confidentiality of Contact Data",
+      "Root-Cause Feedback Analysis",
+      "Team-Wide Process Adoption",
+      "End-to-End Documentation",
+      "Zero Audit Findings Record",
     ],
-    visualType: "tracker-ops",
+    visualType: "audit-rootcause",
     tags: [
-      "HR Trackers",
-      "Recruitment Sourcing",
-      "MS Excel",
-      "Stakeholder Coordination",
-      "Data Confidentiality",
+      "Customer Feedback Analysis",
+      "Problem-Solving",
+      "Audit Compliance",
+      "Process Optimization",
+      "Data Accuracy",
     ],
   },
   {
-    id: "market-research-mentoring",
+    id: "excel-kpi-reporting",
     num: "03",
-    category: "Market Research & Team Leadership",
-    title: "40+ Target Account Research & Intern Onboarding",
-    subtitle: "InternzValley, Bangalore • Weekly Management Reporting & Mentoring",
+    category: "Analytics & Reporting",
+    title: "Leadership Operational KPI Reporting in MS Excel",
+    subtitle: "IndiGo Cargo Operations, Delhi • Weekly & Monthly Visibility",
     description:
-      "Prepared weekly documentation and market research reports across 40+ target accounts to guide outreach priorities, while leading 5 interns (+20% on-time completion) and mentoring 3 new team members.",
+      "Built weekly and monthly operational KPI reports in MS Excel from daily operational records—giving leadership clear visibility into productivity, order fulfillment time, and supply chain speed.",
     fullStory: [
-      "Synthesized market research findings for 40+ target accounts into structured weekly reports and documentation for management decision-making.",
-      "Applied 30+ hours of structured training in business development methodologies to onboard and mentor 3 new team members smoothly.",
-      "Delegated tasks, set clear goals, and monitored weekly progress for a 5-intern team, lifting on-time task completion by 20%.",
+      "Consolidated daily operational data logs into structured MS Excel trackers and executive summary tables for leadership review.",
+      "Monitored key throughput indicators including overall team productivity, order fulfillment turnaround, and supply chain velocity.",
+      "Translated raw operational records into crisp, decision-ready reporting—forming the analytical backbone for tracking marketing funnel metrics and campaign conversions.",
     ],
     metrics: [
-      { value: "40+", label: "Target Accounts Documented", arrow: true },
-      { value: "+20%", label: "On-Time Task Completion", arrow: true },
-      { value: "3", label: "New Members Mentored", arrow: true },
+      { value: "Weekly", label: "& Monthly KPI Cadence", arrow: false },
+      { value: "Excel", label: "Daily Data Synthesis", arrow: true },
+      { value: "3 Core", label: "Productivity & Speed KPIs", arrow: false },
     ],
     highlights: [
-      "Weekly Executive Reporting",
-      "5-Intern Team Delegation & Tracking",
-      "30+ Hours Methodology Training",
-      "Structured Onboarding & Mentoring",
+      "Daily-to-Monthly Data Pipelines",
+      "Productivity & Speed Tracking",
+      "Order Fulfillment Monitoring",
+      "Leadership-Ready Summaries",
     ],
-    visualType: "market-research",
+    visualType: "excel-kpi",
     tags: [
-      "Market Research",
-      "Reporting & Documentation",
-      "Team Leadership",
-      "MS Word & PowerPoint",
-      "Onboarding",
+      "MS Excel",
+      "Performance Reporting",
+      "MS PowerPoint",
+      "Operational KPIs",
+      "Data-Driven Decisions",
     ],
   },
 ];
@@ -118,9 +117,9 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
     activeFilter === "all"
       ? projectsData
       : projectsData.filter((p) => {
-          if (activeFilter === "hr") return p.category.includes("HR Research");
-          if (activeFilter === "ops") return p.category.includes("Trackers");
-          if (activeFilter === "research") return p.category.includes("Market Research");
+          if (activeFilter === "ops") return p.category.includes("Stakeholder");
+          if (activeFilter === "process") return p.category.includes("Process");
+          if (activeFilter === "analytics") return p.category.includes("Analytics");
           return true;
         });
 
@@ -170,19 +169,19 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
                 lineHeight: 1,
               }}
             >
-              featured <span style={{ fontStyle: "italic", fontWeight: 400 }}>Projects</span>
+              featured <span style={{ fontStyle: "italic", fontWeight: 400 }}>Impact</span>
             </h2>
           </div>
 
           <p
             style={{
-              color: "#A3AAC0",
+              color: "#A6B4BD",
               fontSize: "1.08rem",
-              maxWidth: "640px",
+              maxWidth: "650px",
               margin: "16px auto 0 auto",
             }}
           >
-            HR benefits survey research, confidential tracker optimization, and weekly management reporting backed by measurable outcomes.
+            Key operational, stakeholder, and Excel reporting initiatives from 2 years at IndiGo—built for speed, accuracy, and measurable impact.
           </p>
 
           <div
@@ -192,7 +191,7 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
               alignItems: "center",
               gap: "4px",
               marginTop: "24px",
-              color: "var(--accent-amber)",
+              color: "var(--accent-coral)",
             }}
           >
             <div
@@ -200,7 +199,7 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
                 width: "20px",
                 height: "32px",
                 borderRadius: "10px",
-                border: "2px solid #555C6E",
+                border: "2px solid #52626A",
                 display: "flex",
                 justifyContent: "center",
                 paddingTop: "6px",
@@ -211,7 +210,7 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
                   width: "4px",
                   height: "8px",
                   borderRadius: "2px",
-                  backgroundColor: "var(--accent-amber)",
+                  backgroundColor: "var(--accent-coral)",
                 }}
               />
             </div>
@@ -232,10 +231,10 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
           }}
         >
           {[
-            { id: "all", label: "All Projects" },
-            { id: "hr", label: "HR Survey & Benefits" },
-            { id: "ops", label: "Trackers & Operations" },
-            { id: "research", label: "Research & Leadership" },
+            { id: "all", label: "All Initiatives" },
+            { id: "ops", label: "Stakeholder Ops" },
+            { id: "process", label: "Process & Audits" },
+            { id: "analytics", label: "Excel KPI Reporting" },
           ].map((btn) => {
             const isActive = activeFilter === btn.id;
             return (
@@ -380,7 +379,7 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
                       style={{
                         fontSize: "0.78rem",
                         fontWeight: 700,
-                        background: "#EFF1F5",
+                        background: "#F2EFE9",
                         color: "var(--text-primary)",
                         padding: "5px 12px",
                         borderRadius: "var(--radius-full)",
@@ -400,7 +399,7 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
                   className="btn-primary"
                   style={{ width: "100%", maxWidth: "260px" }}
                 >
-                  <span>View Case Study</span>
+                  <span>Inspect Case Study</span>
                   <ArrowUpRight size={18} />
                 </button>
               </div>
@@ -424,7 +423,7 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
                   style={{
                     position: "absolute",
                     inset: 0,
-                    backgroundColor: "rgba(17, 19, 24, 0.45)",
+                    backgroundColor: "rgba(16, 22, 25, 0.45)",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -441,7 +440,7 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
                       pointerEvents: "none",
                     }}
                   >
-                    <span>Inspect Project</span>
+                    <span>Inspect Case Study</span>
                     <ArrowUpRight size={16} />
                   </span>
                 </div>

@@ -1,37 +1,37 @@
 :root {
-  --bg-canvas: #f7f7f4;
+  --bg-canvas: #faf8f4;
   --bg-card: #ffffff;
-  --bg-card-subtle: #eff1f5;
-  --bg-dark: #111318;
-  --bg-dark-card: #191d26;
-  --bg-dark-subtle: #232834;
-  --text-primary: #111318;
-  --text-secondary: #4e5361;
-  --text-muted: #7b8191;
+  --bg-card-subtle: #f2efe9;
+  --bg-dark: #101619;
+  --bg-dark-card: #172024;
+  --bg-dark-subtle: #202c32;
+  --text-primary: #101619;
+  --text-secondary: #434d56;
+  --text-muted: #6b7680;
   --text-inverse: #ffffff;
-  --text-inverse-muted: #a3aac0;
-  --accent-primary: #2563eb;
-  --accent-primary-hover: #1d4ed8;
-  --accent-primary-light: #eff6ff;
+  --text-inverse-muted: #a6b4bd;
+  --accent-primary: #0f766e;
+  --accent-primary-hover: #0d635c;
+  --accent-primary-light: #e6f6f4;
+  --accent-coral: #ea580c;
+  --accent-coral-bg: #fff3eb;
   --accent-amber: #f59e0b;
   --accent-amber-bg: #fffbeb;
   --accent-green: #10b981;
   --accent-green-bg: #ecfdf5;
-  --accent-indigo: #4f46e5;
-  --accent-indigo-bg: #eef2ff;
-  --border-color: #e2e4ea;
-  --border-dark: #111318;
-  --border-subtle: #ebedf2;
+  --border-color: #e4dfd6;
+  --border-dark: #101619;
+  --border-subtle: #edeae2;
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 22px;
   --radius-xl: 32px;
   --radius-full: 9999px;
-  --shadow-sm: 0 2px 8px rgba(17, 19, 24, 0.04);
-  --shadow-card: 0 10px 30px -5px rgba(17, 19, 24, 0.06);
-  --shadow-pop: 4px 4px 0px #111318;
-  --shadow-pop-sm: 2px 2px 0px #111318;
-  --shadow-glow-primary: 0 0 40px rgba(37, 99, 235, 0.22);
+  --shadow-sm: 0 2px 8px rgba(16, 22, 25, 0.04);
+  --shadow-card: 0 10px 30px -5px rgba(16, 22, 25, 0.06);
+  --shadow-pop: 4px 4px 0px #101619;
+  --shadow-pop-sm: 2px 2px 0px #101619;
+  --shadow-glow-primary: 0 0 40px rgba(15, 118, 110, 0.24);
 }
 
 * {
@@ -47,7 +47,7 @@ html {
 }
 
 body {
-  font-family: var(--font-body), "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-body), "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: var(--bg-canvas);
   color: var(--text-primary);
   line-height: 1.6;
@@ -60,7 +60,7 @@ body:before {
   pointer-events: none;
   z-index: 999;
   opacity: 0.55;
-  background-image: radial-gradient(rgba(17, 19, 24, 0.045) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(16, 22, 25, 0.045) 1px, transparent 1px);
   background-size: 24px 24px;
   position: fixed;
   inset: 0;
@@ -72,7 +72,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-heading), "Space Grotesk", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-heading), "Bricolage Grotesque", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   color: var(--text-primary);
   letter-spacing: -0.03em;
   font-weight: 700;
@@ -106,7 +106,7 @@ img {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #cfd4df;
+  background: #cfc9be;
   border-radius: 5px;
 }
 
@@ -129,7 +129,7 @@ img {
 /* Neo-Brutalist Sticker Pills */
 .sticker-pill {
   border-radius: var(--radius-full);
-  font-family: var(--font-heading), "Space Grotesk", sans-serif;
+  font-family: var(--font-heading), "Bricolage Grotesque", sans-serif;
   border: 2px solid var(--border-dark);
   background-color: var(--bg-card);
   color: var(--text-primary);
@@ -152,7 +152,7 @@ img {
 .sticker-pill.dark {
   background-color: var(--bg-dark);
   color: #fff;
-  border-color: #2e3442;
+  border-color: #29363c;
 }
 
 .sticker-pill.accent {
@@ -173,7 +173,7 @@ img {
 }
 
 .section-title .dot {
-  color: var(--accent-primary);
+  color: var(--accent-coral);
 }
 
 .section-subtitle {
@@ -194,9 +194,9 @@ img {
 }
 
 .editorial-card:hover {
-  border-color: #c8cedb;
+  border-color: #c8c1b5;
   transform: translateY(-4px);
-  box-shadow: 0 16px 40px -10px rgba(17, 19, 24, 0.1);
+  box-shadow: 0 16px 40px -10px rgba(16, 22, 25, 0.1);
 }
 
 .dark-segment {
@@ -252,7 +252,6 @@ img {
 }
 
 @keyframes pulse-subtle {
-
   0%,
   100% {
     opacity: 1;
@@ -270,7 +269,6 @@ img {
 }
 
 @keyframes wave {
-
   0%,
   100% {
     transform: rotate(0deg);
@@ -296,8 +294,8 @@ img {
 /* Metric Box */
 .metric-box {
   color: #fff;
-  background-color: #111318;
-  border: 1px solid #2b303d;
+  background-color: #101619;
+  border: 1px solid #263339;
   border-radius: 18px;
   flex-direction: column;
   justify-content: space-between;
@@ -310,32 +308,32 @@ img {
 }
 
 .metric-box:hover {
-  border-color: var(--accent-green);
+  border-color: var(--accent-coral);
   transform: translateY(-3px);
 }
 
 .metric-box .metric-value {
-  font-family: var(--font-heading), "Space Grotesk", sans-serif;
+  font-family: var(--font-heading), "Bricolage Grotesque", sans-serif;
   color: #fff;
   align-items: center;
   gap: 8px;
-  font-size: 1.9rem;
+  font-size: 1.85rem;
   font-weight: 700;
   display: flex;
 }
 
 .metric-box .metric-arrow {
   color: var(--accent-green);
-  font-size: 1.45rem;
+  font-size: 1.4rem;
   font-weight: 700;
 }
 
 .metric-box .metric-label {
-  color: #a6aec2;
+  color: #a6b4bd;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   margin-top: 8px;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 600;
 }
 
@@ -343,7 +341,7 @@ img {
 .btn-primary {
   background-color: var(--accent-primary);
   color: #fff;
-  font-family: var(--font-heading), "Space Grotesk", sans-serif;
+  font-family: var(--font-heading), "Bricolage Grotesque", sans-serif;
   border-radius: var(--radius-full);
   border: 2px solid var(--border-dark);
   box-shadow: var(--shadow-pop);
@@ -373,7 +371,7 @@ img {
 .btn-dark {
   background-color: var(--bg-dark);
   color: #fff;
-  font-family: var(--font-heading), "Space Grotesk", sans-serif;
+  font-family: var(--font-heading), "Bricolage Grotesque", sans-serif;
   border-radius: var(--radius-full);
   border: 2px solid var(--border-dark);
   box-shadow: var(--shadow-pop);
@@ -391,13 +389,13 @@ img {
 
 .btn-dark:hover {
   box-shadow: 6px 6px 0px var(--border-dark);
-  background-color: #232834;
+  background-color: #1c262b;
   transform: translateY(-2px);
 }
 
 .btn-outline {
   color: var(--text-primary);
-  font-family: var(--font-heading), "Space Grotesk", sans-serif;
+  font-family: var(--font-heading), "Bricolage Grotesque", sans-serif;
   border-radius: var(--radius-full);
   border: 2px solid var(--border-dark);
   box-shadow: var(--shadow-pop-sm);
@@ -415,7 +413,7 @@ img {
 
 .btn-outline:hover {
   box-shadow: var(--shadow-pop);
-  background-color: #f4f6fb;
+  background-color: #f3efe8;
   transform: translateY(-2px);
 }
 
@@ -424,7 +422,7 @@ img {
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
   z-index: 1000;
-  background: rgba(17, 19, 24, 0.76);
+  background: rgba(16, 22, 25, 0.78);
   justify-content: center;
   align-items: center;
   padding: 20px;
@@ -465,7 +463,7 @@ img {
   color: #fff;
   border: 2px solid var(--accent-primary);
   border-radius: var(--radius-full);
-  font-family: var(--font-heading), "Space Grotesk", sans-serif;
+  font-family: var(--font-heading), "Bricolage Grotesque", sans-serif;
   z-index: 2000;
   align-items: center;
   gap: 12px;

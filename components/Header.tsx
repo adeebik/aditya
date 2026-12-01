@@ -14,7 +14,7 @@ export default function Header({ onOpenResume }: HeaderProps) {
     { href: "#about", label: "About" },
     { href: "#experience", label: "Experience" },
     { href: "#skills", label: "Skills & Tools" },
-    { href: "#projects", label: "Projects" },
+    { href: "#projects", label: "Impact" },
     { href: "#education", label: "Education" },
     { href: "#contact", label: "Contact" },
   ];
@@ -25,10 +25,10 @@ export default function Header({ onOpenResume }: HeaderProps) {
         position: "sticky",
         top: 0,
         zIndex: 100,
-        backgroundColor: "rgba(247, 247, 244, 0.88)",
+        backgroundColor: "rgba(250, 248, 244, 0.88)",
         backdropFilter: "blur(12px)",
         WebkitBackdropFilter: "blur(12px)",
-        borderBottom: "1.5px solid rgba(226, 228, 234, 0.9)",
+        borderBottom: "1.5px solid rgba(228, 223, 214, 0.9)",
         transition: "all 0.25s ease",
         padding: "16px 0",
       }}
@@ -71,7 +71,7 @@ export default function Header({ onOpenResume }: HeaderProps) {
               letterSpacing: "-0.03em",
             }}
           >
-            PB
+            AK
             <span
               style={{
                 position: "absolute",
@@ -80,7 +80,7 @@ export default function Header({ onOpenResume }: HeaderProps) {
                 width: "10px",
                 height: "10px",
                 borderRadius: "50%",
-                backgroundColor: "var(--accent-amber)",
+                backgroundColor: "var(--accent-coral)",
                 border: "2px solid var(--border-dark)",
               }}
             />
@@ -96,7 +96,7 @@ export default function Header({ onOpenResume }: HeaderProps) {
                   color: "var(--text-primary)",
                 }}
               >
-                Pranav Bakshi
+                Aditya Kumar
               </span>
               <span
                 className="pulse-badge"
@@ -108,7 +108,7 @@ export default function Header({ onOpenResume }: HeaderProps) {
                   backgroundColor: "var(--accent-green)",
                   boxShadow: "0 0 8px rgba(16, 185, 129, 0.6)",
                 }}
-                title="Seeking HR Intern Roles in Bangalore & Remote"
+                title="Open to Growth, Marketing & Operations Roles"
               />
             </div>
             <p
@@ -118,7 +118,7 @@ export default function Header({ onOpenResume }: HeaderProps) {
                 fontWeight: 600,
               }}
             >
-              HR Operations &amp; Analytics
+              Growth, Marketing &amp; Operations
             </p>
           </div>
         </a>
@@ -131,7 +131,7 @@ export default function Header({ onOpenResume }: HeaderProps) {
               alignItems: "center",
               gap: "20px",
               listStyle: "none",
-              background: "rgba(255, 255, 255, 0.85)",
+              background: "rgba(255, 255, 255, 0.88)",
               padding: "8px 20px",
               borderRadius: "var(--radius-full)",
               border: "1.5px solid var(--border-color)",

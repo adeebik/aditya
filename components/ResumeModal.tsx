@@ -47,10 +47,10 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
         >
           <div>
             <h3 style={{ fontSize: "1.3rem", fontWeight: 700 }}>
-              Pranav Bakshi — Resume
+              Aditya Kumar — Resume
             </h3>
             <p style={{ fontSize: "0.84rem", color: "var(--text-muted)", fontWeight: 600 }}>
-              HR Operations • Recruitment Sourcing • Power BI &amp; MS Excel
+              Growth &amp; Marketing • Operations • Excel KPI Reporting
             </p>
           </div>
 
@@ -101,7 +101,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
           {/* Header */}
           <div style={{ borderBottom: "2px solid var(--border-dark)", paddingBottom: "16px" }}>
             <h2 style={{ fontSize: "1.9rem", fontWeight: 700, letterSpacing: "-0.03em" }}>
-              Pranav Bakshi
+              Aditya Kumar
             </h2>
             <div
               style={{
@@ -115,21 +115,21 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               }}
             >
               <span style={{ display: "inline-flex", alignItems: "center", gap: "5px" }}>
-                <MapPin size={14} color="#2563EB" /> Bangalore, KA
+                <MapPin size={14} color="#0F766E" /> Delhi
               </span>
               <span style={{ display: "inline-flex", alignItems: "center", gap: "5px" }}>
-                <Phone size={14} color="#2563EB" /> 6360103943
+                <Phone size={14} color="#0F766E" /> +91-9580072770
               </span>
               <span style={{ display: "inline-flex", alignItems: "center", gap: "5px" }}>
-                <Mail size={14} color="#2563EB" /> pranavbakshi7@gmail.com
+                <Mail size={14} color="#0F766E" /> mailaditya1205@gmail.com
               </span>
               <a
-                href="https://www.linkedin.com/in/pranav-bakshi-8a260027b"
+                href="https://www.linkedin.com/in/adityakumar1205"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ display: "inline-flex", alignItems: "center", gap: "5px", color: "var(--accent-primary)" }}
               >
-                <ExternalLink size={14} /> linkedin.com/in/pranav-bakshi-8a260027b
+                <ExternalLink size={14} /> linkedin.com/in/adityakumar1205
               </a>
             </div>
           </div>
@@ -140,7 +140,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               Summary
             </h4>
             <p style={{ fontSize: "0.92rem", color: "var(--text-secondary)", lineHeight: 1.6 }}>
-              Motivated MBA candidate seeking an HR Intern role, with a BBA degree and hands-on experience in recruitment sourcing and MS Office reporting. Led a team of 5 interns and generated 120+ qualified leads during a business development internship, supporting HR operations and employee engagement initiatives in fast-paced, technology-driven settings.
+              BBA graduate and current MBA student (Lovely Professional University, 2028) with 2 years at IndiGo managing high-volume client and vendor communication, tracking performance data, and fixing process gaps. Bringing that same follow-through to growth and marketing: reaching students and target audiences, tracking what converts, and turning feedback into better campaigns. Strong in Excel reporting, written communication, and working with cross-functional teams.
             </p>
           </div>
 
@@ -150,15 +150,14 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               Experience
             </h4>
             <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "8px", marginBottom: "6px" }}>
-              <strong style={{ fontSize: "0.98rem" }}>InternzValley — Business Development Intern &amp; Team Leader</strong>
-              <span style={{ fontSize: "0.85rem", color: "var(--text-muted)", fontWeight: 600 }}>Bangalore, KA | Sep 2023 – Mar 2024</span>
+              <strong style={{ fontSize: "0.98rem" }}>Executive, Cargo Operations — IndiGo</strong>
+              <span style={{ fontSize: "0.85rem", color: "var(--text-muted)", fontWeight: 600 }}>Delhi | January 2024 – February 2026</span>
             </div>
             <ul style={{ paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "0.9rem", color: "var(--text-secondary)" }}>
-              <li>Led a team of 5 interns through goal setting, task delegation, and weekly performance monitoring, improving on-time task completion by 20%.</li>
-              <li>Sourced and screened 120+ prospective leads, then coordinated interview-style follow-ups and candidate follow-ups with 80+ contacts across internal and external stakeholders.</li>
-              <li>Maintained and updated lead records and trackers for 150+ entries, keeping confidentiality of contact information and cutting record-search time by 30%.</li>
-              <li>Prepared weekly reports and documentation on market research findings for 40+ target accounts, supporting management decisions on outreach priorities.</li>
-              <li>Completed 30+ hours of structured training in business development methodologies and applied it to onboarding and mentoring 3 new team members.</li>
+              <li>Cut average issue-resolution time from hours to minutes across high-volume daily client and vendor requests, as the single point of contact between clients, vendors, and internal teams.</li>
+              <li>Reduced recurring delays and complaints within the first 6 months by tracing root causes and guiding teammates to implement lasting process fixes.</li>
+              <li>Delivered weekly and monthly operational KPI reports to leadership—built in Excel from daily operational data records—tracking overall productivity, order fulfillment time, and supply chain speed.</li>
+              <li>Kept all shipments audit-clean (zero compliance findings) by owning documentation and data accuracy end to end.</li>
             </ul>
           </div>
 
@@ -167,14 +166,23 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
             <h4 style={{ fontSize: "0.9rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "var(--accent-primary)", marginBottom: "8px" }}>
               Education
             </h4>
-            <div style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "0.9rem" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.9rem" }}>
               <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "8px" }}>
-                <strong>Master of Business Administration (General), Lovely Professional University</strong>
-                <span style={{ color: "var(--text-muted)", fontWeight: 600 }}>In Progress</span>
+                <strong>Lovely Professional University, MBA (Pursuing)</strong>
+                <span style={{ color: "var(--text-muted)", fontWeight: 600 }}>Expected completion: 2028</span>
+              </div>
+              <div>
+                <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "8px" }}>
+                  <strong>Kristu Jayanti College, BBA</strong>
+                  <span style={{ color: "var(--text-muted)", fontWeight: 600 }}>3 Years</span>
+                </div>
+                <p style={{ fontSize: "0.86rem", color: "var(--text-secondary)", marginTop: "3px" }}>
+                  Relevant coursework: Marketing Management, Business Communication, Information Technology for Business, Financial Accounting, Principles of Management
+                </p>
               </div>
               <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "8px" }}>
-                <strong>Bachelor of Business Administration (General), Kristu Jayanti College</strong>
-                <span style={{ color: "var(--text-muted)", fontWeight: 600 }}>2023</span>
+                <strong>Mount Litera Zee School, Senior Secondary</strong>
+                <span style={{ color: "var(--text-muted)", fontWeight: 600 }}>Science (Physics, Chemistry, Mathematics)</span>
               </div>
             </div>
           </div>
@@ -185,31 +193,9 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               Skills
             </h4>
             <div style={{ display: "flex", flexDirection: "column", gap: "5px", fontSize: "0.9rem", color: "var(--text-secondary)" }}>
-              <div><strong style={{ color: "var(--text-primary)" }}>HR &amp; Recruitment:</strong> HR operations, employee engagement, HR reports, trackers</div>
-              <div><strong style={{ color: "var(--text-primary)" }}>Business &amp; Marketing:</strong> Market research, lead generation, customer outreach, digital marketing, reporting and documentation</div>
-              <div><strong style={{ color: "var(--text-primary)" }}>Tools:</strong> MS Office (Excel, Word, PowerPoint), Power BI, Tableau</div>
-            </div>
-          </div>
-
-          {/* Projects & Certifications */}
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "18px" }}>
-            <div>
-              <h4 style={{ fontSize: "0.9rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "var(--accent-primary)", marginBottom: "8px" }}>
-                Projects
-              </h4>
-              <strong style={{ fontSize: "0.92rem" }}>Employee Perception of Allowance Schemes, South Indian Bank, Bengaluru</strong>
-              <p style={{ fontSize: "0.88rem", color: "var(--text-secondary)", marginTop: "4px", lineHeight: 1.5 }}>
-                Designed and conducted an employee survey study on allowance schemes (30+ respondents), analyzing results in Excel and presenting findings on HR benefits and engagement while keeping responses confidential.
-              </p>
-            </div>
-
-            <div>
-              <h4 style={{ fontSize: "0.9rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "var(--accent-primary)", marginBottom: "8px" }}>
-                Certifications
-              </h4>
-              <p style={{ fontSize: "0.9rem", color: "var(--text-secondary)" }}>
-                <strong style={{ color: "var(--text-primary)" }}>Fundamentals of Digital Marketing</strong>, Google Digital Garage (Aug 2023)
-              </p>
+              <div><strong style={{ color: "var(--text-primary)" }}>Growth &amp; Marketing:</strong> Stakeholder outreach, customer feedback analysis, performance reporting, written communication</div>
+              <div><strong style={{ color: "var(--text-primary)" }}>Tools:</strong> MS Office (Excel, PowerPoint, Word)</div>
+              <div><strong style={{ color: "var(--text-primary)" }}>Working Style:</strong> Problem-solving, active listening, patience under pressure</div>
             </div>
           </div>
         </div>

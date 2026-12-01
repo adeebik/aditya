@@ -22,7 +22,7 @@ export default function Toast({ message, type = "success", onClose }: ToastProps
       {type === "success" ? (
         <CheckCircle size={20} color="#10B981" />
       ) : (
-        <AlertCircle size={20} color="#2563EB" />
+        <AlertCircle size={20} color="#0F766E" />
       )}
       <span>{message}</span>
       <button

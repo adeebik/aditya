@@ -1,7 +1,8 @@
 "use client";
 
 import React from "react";
-import { Users, BarChart2, ShieldCheck, ArrowRight, MapPin, GraduationCap } from "lucide-react";
+import Image from "next/image";
+import { Megaphone, BarChart2, ShieldCheck, ArrowRight, MapPin, GraduationCap } from "lucide-react";
 
 export default function About() {
   return (
@@ -30,18 +31,18 @@ export default function About() {
                   fontWeight: 400,
                 }}
               >
-                I&apos;m <strong style={{ color: "var(--text-primary)" }}>Pranav Bakshi</strong>, a motivated MBA candidate at{" "}
+                I&apos;m <strong style={{ color: "var(--text-primary)" }}>Aditya Kumar</strong>, a BBA graduate from Kristu Jayanti College and current MBA candidate at{" "}
                 <span
                   style={{
-                    borderBottom: "3px solid var(--accent-primary)",
+                    borderBottom: "3px solid var(--accent-coral)",
                     fontWeight: 700,
                     color: "var(--text-primary)",
                   }}
                 >
-                  Lovely Professional University
-                </span>{" "}
-                and a BBA graduate from Kristu Jayanti College (2023), currently seeking an{" "}
-                <strong style={{ color: "var(--text-primary)" }}>HR Intern</strong> role in fast-paced, technology-driven settings.
+                  Lovely Professional University (2028)
+                </span>
+                , bringing 2 years of frontline operational discipline from{" "}
+                <strong style={{ color: "var(--text-primary)" }}>IndiGo</strong> in Delhi.
               </p>
 
               <p
@@ -52,8 +53,7 @@ export default function About() {
                   fontWeight: 400,
                 }}
               >
-                During my Business Development &amp; Team Leader internship at{" "}
-                <strong style={{ color: "var(--text-primary)" }}>InternzValley</strong> in Bangalore, I led a team of 5 interns, generated 120+ qualified leads, coordinated follow-ups across 80+ contacts, and maintained confidential trackers of 150+ entries—cutting record-search time by 30%.
+                As Executive in Cargo Operations, I managed high-volume client and vendor communication as a single point of contact, tracked daily performance data in Excel, and fixed process gaps—cutting average issue-resolution time from hours to minutes and maintaining zero audit compliance findings.
               </p>
 
               <p
@@ -64,10 +64,9 @@ export default function About() {
                   fontWeight: 400,
                 }}
               >
-                Paired with hands-on survey research at South Indian Bank and strong command of{" "}
-                <strong style={{ color: "var(--text-primary)" }}>MS Excel</strong>,{" "}
-                <strong style={{ color: "var(--text-primary)" }}>Power BI</strong>, and{" "}
-                <strong style={{ color: "var(--text-primary)" }}>Tableau</strong>, I bring structured reporting, analytical clarity, and people-first coordination to HR operations and employee engagement initiatives.
+                Now, I&apos;m channeling that same execution rigor into{" "}
+                <strong style={{ color: "var(--text-primary)" }}>growth and marketing</strong>: reaching audiences and student communities, tracking what converts, and turning customer feedback into sharper campaigns—backed by{" "}
+                <strong style={{ color: "var(--text-primary)" }}>MS Excel reporting</strong>, clear written communication, and cross-functional collaboration.
               </p>
             </div>
 
@@ -97,22 +96,22 @@ export default function About() {
                     width: "42px",
                     height: "42px",
                     borderRadius: "10px",
-                    background: "var(--accent-primary-light)",
-                    color: "var(--accent-primary)",
+                    background: "var(--accent-coral-bg)",
+                    color: "var(--accent-coral)",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
                     flexShrink: 0,
                   }}
                 >
-                  <Users size={22} />
+                  <Megaphone size={22} />
                 </div>
                 <div>
                   <h4 style={{ fontSize: "0.95rem", fontWeight: 700 }}>
-                    HR &amp; Engagement
+                    Growth &amp; Outreach
                   </h4>
                   <p style={{ fontSize: "0.8rem", color: "var(--text-muted)" }}>
-                    Operations &amp; Onboarding
+                    Campaigns &amp; Feedback
                   </p>
                 </div>
               </div>
@@ -134,8 +133,8 @@ export default function About() {
                     width: "42px",
                     height: "42px",
                     borderRadius: "10px",
-                    background: "var(--accent-amber-bg)",
-                    color: "var(--accent-amber)",
+                    background: "var(--accent-primary-light)",
+                    color: "var(--accent-primary)",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -146,10 +145,10 @@ export default function About() {
                 </div>
                 <div>
                   <h4 style={{ fontSize: "0.95rem", fontWeight: 700 }}>
-                    Power BI &amp; Excel
+                    Excel KPI Reporting
                   </h4>
                   <p style={{ fontSize: "0.8rem", color: "var(--text-muted)" }}>
-                    HR Reports &amp; Trackers
+                    Performance &amp; Metrics
                   </p>
                 </div>
               </div>
@@ -183,10 +182,10 @@ export default function About() {
                 </div>
                 <div>
                   <h4 style={{ fontSize: "0.95rem", fontWeight: 700 }}>
-                    Data Integrity
+                    Audit-Clean Rigor
                   </h4>
                   <p style={{ fontSize: "0.8rem", color: "var(--text-muted)" }}>
-                    Confidential Records
+                    Zero Compliance Gaps
                   </p>
                 </div>
               </div>
@@ -206,7 +205,7 @@ export default function About() {
               style={{
                 position: "relative",
                 width: "100%",
-                maxWidth: "400px",
+                maxWidth: "410px",
                 borderRadius: "var(--radius-xl)",
                 border: "2px solid var(--border-dark)",
                 backgroundColor: "#FFFFFF",
@@ -233,8 +232,8 @@ export default function About() {
                     gap: "6px",
                   }}
                 >
-                  <MapPin size={13} color="#F59E0B" />
-                  <span>Bangalore, KA</span>
+                  <MapPin size={13} color="#EA580C" />
+                  <span>Delhi, India</span>
                 </div>
 
                 <span
@@ -248,47 +247,48 @@ export default function About() {
                     fontWeight: 700,
                   }}
                 >
-                  Available Immediately
+                  Open to Opportunities
                 </span>
               </div>
 
-              {/* Monogram Banner */}
+              {/* Portrait Banner */}
               <div
                 style={{
                   borderRadius: "var(--radius-lg)",
                   border: "2px solid var(--border-dark)",
-                  background: "linear-gradient(135deg, #111318 0%, #1E3A8A 100%)",
-                  padding: "28px 22px",
+                  background: "linear-gradient(135deg, #101619 0%, #0F766E 100%)",
+                  padding: "20px",
                   color: "#FFFFFF",
                   display: "flex",
                   alignItems: "center",
-                  gap: "18px",
+                  gap: "16px",
                 }}
               >
                 <div
                   style={{
-                    width: "68px",
-                    height: "68px",
+                    position: "relative",
+                    width: "72px",
+                    height: "72px",
                     borderRadius: "18px",
-                    background: "var(--accent-primary)",
                     border: "2px solid #FFFFFF",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    fontFamily: "var(--font-heading)",
-                    fontSize: "1.8rem",
-                    fontWeight: 700,
+                    overflow: "hidden",
                     flexShrink: 0,
                   }}
                 >
-                  PB
+                  <Image
+                    src="/aditya.jpg"
+                    alt="Aditya Kumar"
+                    fill
+                    sizes="72px"
+                    style={{ objectFit: "cover", objectPosition: "center top" }}
+                  />
                 </div>
                 <div>
                   <div style={{ fontFamily: "var(--font-heading)", fontSize: "1.3rem", fontWeight: 700 }}>
-                    Pranav Bakshi
+                    Aditya Kumar
                   </div>
-                  <div style={{ fontSize: "0.84rem", color: "#CBD5E1", marginTop: "2px" }}>
-                    MBA Candidate • HR &amp; Operations
+                  <div style={{ fontSize: "0.84rem", color: "#D1FAE5", marginTop: "2px" }}>
+                    MBA Candidate • Growth &amp; Operations
                   </div>
                 </div>
               </div>
@@ -304,13 +304,13 @@ export default function About() {
                   }}
                 >
                   <div style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", textTransform: "uppercase" }}>
-                    Leadership
+                    Experience
                   </div>
                   <div style={{ fontFamily: "var(--font-heading)", fontSize: "1.25rem", fontWeight: 700, marginTop: "4px" }}>
-                    5 Interns
+                    2+ Years
                   </div>
                   <div style={{ fontSize: "0.78rem", color: "var(--text-secondary)" }}>
-                    +20% completion
+                    IndiGo Cargo Ops
                   </div>
                 </div>
 
@@ -323,13 +323,13 @@ export default function About() {
                   }}
                 >
                   <div style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", textTransform: "uppercase" }}>
-                    Analytics Stack
+                    Core Toolkit
                   </div>
-                  <div style={{ fontFamily: "var(--font-heading)", fontSize: "1.1rem", fontWeight: 700, marginTop: "4px" }}>
-                    Excel &amp; Power BI
+                  <div style={{ fontFamily: "var(--font-heading)", fontSize: "1.15rem", fontWeight: 700, marginTop: "4px" }}>
+                    MS Excel
                   </div>
                   <div style={{ fontSize: "0.78rem", color: "var(--text-secondary)" }}>
-                    + Tableau &amp; Office
+                    + PowerPoint &amp; Word
                   </div>
                 </div>
               </div>
@@ -343,14 +343,14 @@ export default function About() {
                   padding: "12px 14px",
                   background: "var(--accent-primary-light)",
                   borderRadius: "var(--radius-md)",
-                  border: "1px solid rgba(37, 99, 235, 0.2)",
+                  border: "1px solid rgba(15, 118, 110, 0.22)",
                   fontSize: "0.84rem",
                   fontWeight: 600,
                   color: "var(--text-primary)",
                 }}
               >
-                <GraduationCap size={18} color="#2563EB" style={{ flexShrink: 0 }} />
-                <span>MBA (In Progress), LPU • BBA &apos;23, Kristu Jayanti</span>
+                <GraduationCap size={18} color="#0F766E" style={{ flexShrink: 0 }} />
+                <span>MBA &apos;28 (LPU) • BBA, Kristu Jayanti College</span>
               </div>
 
               {/* Card Footer Bar */}
@@ -370,12 +370,12 @@ export default function About() {
                     Connect on LinkedIn
                   </div>
                   <div style={{ fontSize: "0.76rem", color: "var(--text-muted)" }}>
-                    /in/pranav-bakshi-8a260027b
+                    /in/adityakumar1205
                   </div>
                 </div>
 
                 <a
-                  href="https://www.linkedin.com/in/pranav-bakshi-8a260027b"
+                  href="https://www.linkedin.com/in/adityakumar1205"
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{

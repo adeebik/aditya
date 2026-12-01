@@ -1,50 +1,49 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Plus_Jakarta_Sans } from "next/font/google";
+import { Bricolage_Grotesque, DM_Sans } from "next/font/google";
 import "./globals.css";
 
-const spaceGrotesk = Space_Grotesk({
+const bricolage = Bricolage_Grotesque({
   subsets: ["latin"],
   variable: "--font-heading",
-  display: "swap",
-  weight: ["400", "500", "600", "700"],
-});
-
-const plusJakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  variable: "--font-body",
   display: "swap",
   weight: ["400", "500", "600", "700", "800"],
 });
 
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  variable: "--font-body",
+  display: "swap",
+  weight: ["400", "500", "600", "700"],
+});
+
 export const metadata: Metadata = {
-  title: "Pranav Bakshi | HR Operations, Recruitment & Analytics Portfolio",
+  title: "Aditya Kumar | Growth, Marketing & Operations Portfolio",
   description:
-    "Portfolio of Pranav Bakshi — MBA candidate at Lovely Professional University, BBA graduate from Kristu Jayanti College, and former Business Development Intern & Team Leader at InternzValley skilled in HR operations, recruitment sourcing, MS Excel, Power BI, and Tableau.",
+    "Portfolio of Aditya Kumar — MBA candidate (LPU '28), BBA graduate (Kristu Jayanti College), and former Executive in Cargo Operations at IndiGo (2 years). Skilled in stakeholder outreach, Excel KPI reporting, customer feedback analysis, and cross-functional execution.",
   authors: [
     {
-      name: "Pranav Bakshi",
-      url: "https://www.linkedin.com/in/pranav-bakshi-8a260027b",
+      name: "Aditya Kumar",
+      url: "https://www.linkedin.com/in/adityakumar1205",
     },
   ],
   keywords: [
-    "Pranav Bakshi",
-    "HR Intern",
-    "HR Operations",
-    "Employee Engagement",
-    "Recruitment Sourcing",
-    "Power BI",
-    "MS Excel",
-    "Tableau",
+    "Aditya Kumar",
+    "Growth and Marketing",
+    "Operations Executive",
+    "IndiGo Cargo Operations",
+    "Excel Reporting",
+    "Stakeholder Outreach",
+    "Customer Feedback Analysis",
     "Lovely Professional University",
     "Kristu Jayanti College",
-    "Bangalore",
+    "Delhi",
   ],
   openGraph: {
-    title: "Pranav Bakshi | HR Operations, Recruitment & Analytics Portfolio",
+    title: "Aditya Kumar | Growth, Marketing & Operations Portfolio",
     description:
-      "MBA candidate seeking HR Intern roles — combining recruitment sourcing, team leadership, Excel reporting, and Power BI analytics.",
-    url: "https://www.linkedin.com/in/pranav-bakshi-8a260027b",
-    siteName: "Pranav Bakshi Portfolio",
+      "MBA candidate with 2 years of high-volume client & vendor operations experience at IndiGo — bringing data-driven Excel reporting and stakeholder execution to growth and marketing.",
+    url: "https://www.linkedin.com/in/adityakumar1205",
+    siteName: "Aditya Kumar Portfolio",
     locale: "en_US",
     type: "website",
   },
@@ -56,7 +55,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${plusJakarta.variable}`}>
+    <html lang="en" className={`${bricolage.variable} ${dmSans.variable}`}>
       <body>{children}</body>
     </html>
   );

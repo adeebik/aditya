@@ -3,16 +3,16 @@
 import React from "react";
 
 const skills = [
-  "HR OPERATIONS",
-  "POWER BI ANALYTICS",
-  "MS EXCEL REPORTING",
-  "EMPLOYEE ENGAGEMENT",
-  "RECRUITMENT SOURCING",
-  "TABLEAU",
-  "LEAD GENERATION",
-  "MARKET RESEARCH",
-  "HR TRACKERS",
-  "TEAM LEADERSHIP",
+  "GROWTH & MARKETING",
+  "STAKEHOLDER OUTREACH",
+  "EXCEL KPI REPORTING",
+  "CUSTOMER FEEDBACK ANALYSIS",
+  "PROCESS OPTIMIZATION",
+  "WRITTEN COMMUNICATION",
+  "CROSS-FUNCTIONAL OPS",
+  "ROOT-CAUSE ANALYSIS",
+  "MS OFFICE SUITE",
+  "AUDIT COMPLIANCE",
 ];
 
 export default function SkillsMarquee() {
@@ -58,7 +58,7 @@ export default function SkillsMarquee() {
                 <span>{skill}</span>
                 <span
                   style={{
-                    color: "var(--accent-primary)",
+                    color: "var(--accent-coral)",
                     fontSize: "1.25rem",
                     display: "inline-block",
                   }}

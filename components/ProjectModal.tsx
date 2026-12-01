@@ -3,7 +3,7 @@
 import React from "react";
 import { X, CheckCircle } from "lucide-react";
 
-export type ProjectVisualType = "bank-survey" | "tracker-ops" | "market-research";
+export type ProjectVisualType = "resolution-spoc" | "audit-rootcause" | "excel-kpi";
 
 export interface ProjectData {
   id: string;
@@ -20,13 +20,13 @@ export interface ProjectData {
 }
 
 export function ProjectVisual({ type }: { type: ProjectVisualType }) {
-  if (type === "bank-survey") {
+  if (type === "resolution-spoc") {
     return (
       <div
         style={{
           width: "100%",
           height: "100%",
-          background: "linear-gradient(145deg, #0F172A 0%, #1E293B 100%)",
+          background: "linear-gradient(145deg, #101619 0%, #0F766E 100%)",
           padding: "24px",
           display: "flex",
           flexDirection: "column",
@@ -35,97 +35,98 @@ export function ProjectVisual({ type }: { type: ProjectVisualType }) {
         }}
       >
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-          <span style={{ fontSize: "0.76rem", fontWeight: 700, color: "#93C5FD", letterSpacing: "0.06em", textTransform: "uppercase" }}>
-            Excel Survey Analysis • HR Benefits
+          <span style={{ fontSize: "0.76rem", fontWeight: 700, color: "#99F6E4", letterSpacing: "0.06em", textTransform: "uppercase" }}>
+            High-Volume Escalation Desk
           </span>
-          <span style={{ fontSize: "0.74rem", fontWeight: 700, background: "rgba(16, 185, 129, 0.2)", color: "#34D399", padding: "3px 10px", borderRadius: "9999px" }}>
-            Confidential Study
+          <span style={{ fontSize: "0.74rem", fontWeight: 700, background: "rgba(234, 88, 12, 0.28)", color: "#FED7AA", padding: "3px 10px", borderRadius: "9999px" }}>
+            IndiGo • Delhi
           </span>
         </div>
 
-        <div style={{ margin: "12px 0" }}>
-          <div style={{ fontFamily: "var(--font-heading)", fontSize: "1.2rem", fontWeight: 700 }}>
-            South Indian Bank, Bengaluru
+        <div style={{ margin: "10px 0" }}>
+          <div style={{ fontFamily: "var(--font-heading)", fontSize: "1.25rem", fontWeight: 700 }}>
+            Issue Resolution: Hours → Minutes
           </div>
-          <div style={{ fontSize: "0.82rem", color: "#94A3B8", marginTop: "2px" }}>
-            Employee Perception of Allowance Schemes (30+ Respondents)
+          <div style={{ fontSize: "0.82rem", color: "#CCFBF1", marginTop: "2px" }}>
+            Single Point of Contact Across Clients, Vendors &amp; Internal Teams
           </div>
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+        <div style={{ background: "rgba(16, 22, 25, 0.55)", borderRadius: "12px", padding: "14px", border: "1px solid rgba(255,255,255,0.14)" }}>
+          <div style={{ fontSize: "0.74rem", color: "#99F6E4", marginBottom: "8px", fontWeight: 600 }}>
+            Cross-Functional Resolution Flow
+          </div>
+          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", fontSize: "0.84rem", fontWeight: 700 }}>
+            <span>Client Request</span>
+            <span style={{ color: "#FB923C" }}>→</span>
+            <span>SPOC Triage</span>
+            <span style={{ color: "#FB923C" }}>→</span>
+            <span style={{ color: "#34D399" }}>Minutes</span>
+          </div>
+        </div>
+
+        <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.76rem", color: "#CCFBF1", paddingTop: "10px", borderTop: "1px solid rgba(255,255,255,0.12)" }}>
+          <span>Daily High-Volume Requests</span>
+          <span>Jan 2024 – Feb 2026</span>
+        </div>
+      </div>
+    );
+  }
+
+  if (type === "audit-rootcause") {
+    return (
+      <div
+        style={{
+          width: "100%",
+          height: "100%",
+          background: "linear-gradient(145deg, #172024 0%, #7C2D12 100%)",
+          padding: "24px",
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "space-between",
+          color: "#FFFFFF",
+        }}
+      >
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+          <span style={{ fontSize: "0.76rem", fontWeight: 700, color: "#FED7AA", letterSpacing: "0.06em", textTransform: "uppercase" }}>
+            Root-Cause &amp; Compliance
+          </span>
+          <span style={{ fontSize: "0.74rem", fontWeight: 700, background: "rgba(16, 185, 129, 0.22)", color: "#6EE7B7", padding: "3px 10px", borderRadius: "9999px" }}>
+            100% Audit-Clean
+          </span>
+        </div>
+
+        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px", margin: "12px 0" }}>
+          <div style={{ background: "rgba(255,255,255,0.08)", borderRadius: "12px", padding: "14px", border: "1px solid rgba(255,255,255,0.14)" }}>
+            <div style={{ fontSize: "1.6rem", fontWeight: 700, fontFamily: "var(--font-heading)", color: "#34D399" }}>0</div>
+            <div style={{ fontSize: "0.75rem", color: "#E2E8F0" }}>Compliance Findings</div>
+          </div>
+          <div style={{ background: "rgba(255,255,255,0.08)", borderRadius: "12px", padding: "14px", border: "1px solid rgba(255,255,255,0.14)" }}>
+            <div style={{ fontSize: "1.6rem", fontWeight: 700, fontFamily: "var(--font-heading)", color: "#FDBA74" }}>6 Mos</div>
+            <div style={{ fontSize: "0.75rem", color: "#E2E8F0" }}>Delay Fix Horizon</div>
+          </div>
+        </div>
+
+        <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
           {[
-            { label: "Allowance Awareness", pct: 86, color: "#3B82F6" },
-            { label: "Benefits Alignment", pct: 78, color: "#10B981" },
-            { label: "Engagement Impact", pct: 84, color: "#F59E0B" },
+            { label: "Documentation Accuracy", pct: 100, color: "#10B981" },
+            { label: "Process Gap Closure", pct: 94, color: "#FB923C" },
           ].map((bar) => (
             <div key={bar.label}>
-              <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.76rem", color: "#CBD5E1", marginBottom: "4px" }}>
+              <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.75rem", color: "#E2E8F0", marginBottom: "4px" }}>
                 <span>{bar.label}</span>
                 <span>{bar.pct}%</span>
               </div>
-              <div style={{ width: "100%", height: "8px", background: "rgba(255,255,255,0.1)", borderRadius: "9999px", overflow: "hidden" }}>
+              <div style={{ width: "100%", height: "8px", background: "rgba(255,255,255,0.12)", borderRadius: "9999px", overflow: "hidden" }}>
                 <div style={{ width: `${bar.pct}%`, height: "100%", background: bar.color, borderRadius: "9999px" }} />
               </div>
             </div>
           ))}
         </div>
 
-        <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.76rem", color: "#94A3B8", paddingTop: "10px", borderTop: "1px solid rgba(255,255,255,0.1)" }}>
-          <span>Tool: MS Excel &amp; Presentation Deck</span>
-          <span>n = 30+ Employees</span>
-        </div>
-      </div>
-    );
-  }
-
-  if (type === "tracker-ops") {
-    return (
-      <div
-        style={{
-          width: "100%",
-          height: "100%",
-          background: "linear-gradient(145deg, #111318 0%, #1E3A8A 100%)",
-          padding: "24px",
-          display: "flex",
-          flexDirection: "column",
-          justifyContent: "space-between",
-          color: "#FFFFFF",
-        }}
-      >
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-          <span style={{ fontSize: "0.76rem", fontWeight: 700, color: "#FCD34D", letterSpacing: "0.06em", textTransform: "uppercase" }}>
-            Pipeline &amp; Tracker System
-          </span>
-          <span style={{ fontSize: "0.74rem", fontWeight: 700, background: "rgba(37, 99, 235, 0.35)", color: "#BFDBFE", padding: "3px 10px", borderRadius: "9999px" }}>
-            InternzValley
-          </span>
-        </div>
-
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px", margin: "12px 0" }}>
-          <div style={{ background: "rgba(255,255,255,0.08)", borderRadius: "12px", padding: "14px", border: "1px solid rgba(255,255,255,0.12)" }}>
-            <div style={{ fontSize: "1.6rem", fontWeight: 700, fontFamily: "var(--font-heading)", color: "#34D399" }}>-30%</div>
-            <div style={{ fontSize: "0.75rem", color: "#CBD5E1" }}>Record-Search Time</div>
-          </div>
-          <div style={{ background: "rgba(255,255,255,0.08)", borderRadius: "12px", padding: "14px", border: "1px solid rgba(255,255,255,0.12)" }}>
-            <div style={{ fontSize: "1.6rem", fontWeight: 700, fontFamily: "var(--font-heading)", color: "#FCD34D" }}>150+</div>
-            <div style={{ fontSize: "0.75rem", color: "#CBD5E1" }}>Confidential Entries</div>
-          </div>
-        </div>
-
-        <div style={{ background: "rgba(15, 23, 42, 0.6)", borderRadius: "12px", padding: "12px 14px", border: "1px solid rgba(255,255,255,0.1)" }}>
-          <div style={{ fontSize: "0.75rem", color: "#94A3B8", marginBottom: "6px" }}>Follow-Up Workflow</div>
-          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", fontSize: "0.82rem", fontWeight: 700 }}>
-            <span>120+ Screened</span>
-            <span style={{ color: "#60A5FA" }}>→</span>
-            <span>80+ Contacts</span>
-            <span style={{ color: "#60A5FA" }}>→</span>
-            <span style={{ color: "#34D399" }}>Tracked</span>
-          </div>
-        </div>
-
-        <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.76rem", color: "#94A3B8", paddingTop: "10px", borderTop: "1px solid rgba(255,255,255,0.1)" }}>
-          <span>Strict Contact Confidentiality</span>
-          <span>Sep 2023 – Mar 2024</span>
+        <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.76rem", color: "#CBD5E1", paddingTop: "10px", borderTop: "1px solid rgba(255,255,255,0.12)" }}>
+          <span>End-to-End Ownership</span>
+          <span>Team-Wide Implementation</span>
         </div>
       </div>
     );
@@ -136,7 +137,7 @@ export function ProjectVisual({ type }: { type: ProjectVisualType }) {
       style={{
         width: "100%",
         height: "100%",
-        background: "linear-gradient(145deg, #064E3B 0%, #0F172A 100%)",
+        background: "linear-gradient(145deg, #064E3B 0%, #101619 100%)",
         padding: "24px",
         display: "flex",
         flexDirection: "column",
@@ -146,22 +147,22 @@ export function ProjectVisual({ type }: { type: ProjectVisualType }) {
     >
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <span style={{ fontSize: "0.76rem", fontWeight: 700, color: "#6EE7B7", letterSpacing: "0.06em", textTransform: "uppercase" }}>
-          Market Intelligence &amp; Mentoring
+          Leadership KPI Reporting
         </span>
-        <span style={{ fontSize: "0.74rem", fontWeight: 700, background: "rgba(245, 158, 11, 0.25)", color: "#FCD34D", padding: "3px 10px", borderRadius: "9999px" }}>
-          Weekly Reporting
+        <span style={{ fontSize: "0.74rem", fontWeight: 700, background: "rgba(234, 88, 12, 0.25)", color: "#FED7AA", padding: "3px 10px", borderRadius: "9999px" }}>
+          MS Excel
         </span>
       </div>
 
       <div style={{ display: "flex", alignItems: "flex-end", gap: "10px", height: "110px", padding: "10px 8px 0 8px", borderBottom: "1px solid rgba(255,255,255,0.2)" }}>
-        {[48, 65, 58, 82, 74, 96, 88].map((val, idx) => (
+        {[52, 68, 62, 84, 78, 95, 92].map((val, idx) => (
           <div key={idx} style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", gap: "4px" }}>
             <div
               style={{
                 width: "100%",
                 height: `${val}px`,
                 borderRadius: "6px 6px 0 0",
-                background: idx >= 5 ? "#F59E0B" : "#34D399",
+                background: idx >= 5 ? "#EA580C" : "#14B8A6",
               }}
             />
           </div>
@@ -170,22 +171,22 @@ export function ProjectVisual({ type }: { type: ProjectVisualType }) {
 
       <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: "8px", textAlign: "center" }}>
         <div>
-          <div style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: "1.1rem" }}>40+</div>
-          <div style={{ fontSize: "0.7rem", color: "#A7F3D0" }}>Accounts</div>
+          <div style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: "1rem" }}>Productivity</div>
+          <div style={{ fontSize: "0.7rem", color: "#A7F3D0" }}>Tracked</div>
         </div>
         <div>
-          <div style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: "1.1rem" }}>30+ hrs</div>
-          <div style={{ fontSize: "0.7rem", color: "#A7F3D0" }}>Training</div>
+          <div style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: "1rem" }}>Fulfillment</div>
+          <div style={{ fontSize: "0.7rem", color: "#A7F3D0" }}>Time Monitored</div>
         </div>
         <div>
-          <div style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: "1.1rem" }}>3</div>
-          <div style={{ fontSize: "0.7rem", color: "#A7F3D0" }}>Mentored</div>
+          <div style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: "1rem" }}>Supply Chain</div>
+          <div style={{ fontSize: "0.7rem", color: "#A7F3D0" }}>Speed KPIs</div>
         </div>
       </div>
 
-      <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.76rem", color: "#94A3B8", paddingTop: "10px", borderTop: "1px solid rgba(255,255,255,0.1)" }}>
-        <span>Team of 5 Interns Led</span>
-        <span>+20% On-Time Completion</span>
+      <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.76rem", color: "#CBD5E1", paddingTop: "10px", borderTop: "1px solid rgba(255,255,255,0.12)" }}>
+        <span>Daily Operational Data</span>
+        <span>Weekly &amp; Monthly Cadence</span>
       </div>
     </div>
   );
@@ -324,7 +325,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
         {/* Story / Detailed Overview */}
         <div style={{ marginBottom: "28px" }}>
           <h4 style={{ fontSize: "1.2rem", fontWeight: 700, marginBottom: "12px" }}>
-            Project Context &amp; Execution
+            Context &amp; Execution
           </h4>
           <p style={{ fontSize: "1rem", color: "var(--text-secondary)", lineHeight: 1.65, marginBottom: "14px" }}>
             {project.description}
