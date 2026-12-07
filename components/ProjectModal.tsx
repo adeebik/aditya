@@ -1,9 +1,10 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
+import Image from "next/image";
 import { X, CheckCircle } from "lucide-react";
 
-export type ProjectVisualType = "resolution-spoc" | "audit-rootcause" | "excel-kpi";
+export type ProjectVisualType = "totem-brand" | "resolution-spoc" | "audit-rootcause" | "excel-kpi";
 
 export interface ProjectData {
   id: string;
@@ -16,10 +17,81 @@ export interface ProjectData {
   metrics: { value: string; label: string; arrow?: boolean }[];
   highlights: string[];
   visualType: ProjectVisualType;
+  gallery?: { src: string; caption: string }[];
   tags: string[];
 }
 
 export function ProjectVisual({ type }: { type: ProjectVisualType }) {
+  if (type === "totem-brand") {
+    return (
+      <div
+        style={{
+          width: "100%",
+          height: "100%",
+          background: "linear-gradient(145deg, #1E1B18 0%, #2C241E 100%)",
+          padding: "16px",
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "space-between",
+          color: "#FFFFFF",
+        }}
+      >
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "10px" }}>
+          <span style={{ fontSize: "0.74rem", fontWeight: 700, color: "#FDE68A", letterSpacing: "0.06em", textTransform: "uppercase" }}>
+            TOT&apos;EM • Where Folklore Meets Forest
+          </span>
+          <span style={{ fontSize: "0.72rem", fontWeight: 700, background: "rgba(234, 88, 12, 0.3)", color: "#FED7AA", padding: "3px 10px", borderRadius: "9999px" }}>
+            ₹15,000 Sales
+          </span>
+        </div>
+
+        {/* 3-Image Collage */}
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "1fr 1fr 1fr",
+            gap: "10px",
+            flex: 1,
+            minHeight: 0,
+          }}
+        >
+          <div style={{ position: "relative", borderRadius: "10px", overflow: "hidden", border: "1.5px solid rgba(255,255,255,0.18)" }}>
+            <Image
+              src="/projects/totem-cream.jpg"
+              alt="TOT'EM cream floral canvas tote bag"
+              fill
+              sizes="180px"
+              style={{ objectFit: "cover" }}
+            />
+          </div>
+          <div style={{ position: "relative", borderRadius: "10px", overflow: "hidden", border: "1.5px solid rgba(255,255,255,0.18)" }}>
+            <Image
+              src="/projects/totem-black.jpg"
+              alt="TOT'EM black gold-embroidered tote bag"
+              fill
+              sizes="180px"
+              style={{ objectFit: "cover" }}
+            />
+          </div>
+          <div style={{ position: "relative", borderRadius: "10px", overflow: "hidden", border: "1.5px solid rgba(255,255,255,0.18)" }}>
+            <Image
+              src="/projects/totem-brand.jpg"
+              alt="TOT'EM brand crest and tagline"
+              fill
+              sizes="180px"
+              style={{ objectFit: "cover" }}
+            />
+          </div>
+        </div>
+
+        <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.74rem", color: "#E7E5E4", paddingTop: "10px", marginTop: "10px", borderTop: "1px solid rgba(255,255,255,0.12)" }}>
+          <span>Co-Founder • Live Entrepreneurship</span>
+          <span>Click to view all 3 visuals ↗</span>
+        </div>
+      </div>
+    );
+  }
+
   if (type === "resolution-spoc") {
     return (
       <div
@@ -198,7 +270,12 @@ interface ProjectModalProps {
 }
 
 export default function ProjectModal({ project, onClose }: ProjectModalProps) {
+  const [activeImageIdx, setActiveImageIdx] = useState(0);
+
   if (!project) return null;
+
+  const hasGallery = project.gallery && project.gallery.length > 0;
+  const currentIdx = hasGallery && activeImageIdx < project.gallery!.length ? activeImageIdx : 0;
 
   return (
     <div className="modal-overlay" onClick={onClose}>
@@ -286,21 +363,90 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
           </button>
         </div>
 
-        {/* Visual Preview */}
-        <div
-          style={{
-            position: "relative",
-            width: "100%",
-            height: "320px",
-            borderRadius: "var(--radius-md)",
-            overflow: "hidden",
-            border: "2px solid var(--border-dark)",
-            boxShadow: "var(--shadow-pop-sm)",
-            marginBottom: "28px",
-          }}
-        >
-          <ProjectVisual type={project.visualType} />
-        </div>
+        {/* Visual Preview or Interactive Gallery */}
+        {hasGallery ? (
+          <div style={{ marginBottom: "28px" }}>
+            <div
+              style={{
+                position: "relative",
+                width: "100%",
+                height: "420px",
+                borderRadius: "var(--radius-md)",
+                overflow: "hidden",
+                border: "2px solid var(--border-dark)",
+                boxShadow: "var(--shadow-pop-sm)",
+                background: "#1E1B18",
+              }}
+            >
+              <Image
+                src={project.gallery![currentIdx].src}
+                alt={project.gallery![currentIdx].caption}
+                fill
+                sizes="860px"
+                style={{ objectFit: "contain" }}
+              />
+              <div
+                style={{
+                  position: "absolute",
+                  bottom: "12px",
+                  left: "12px",
+                  background: "rgba(16, 22, 25, 0.85)",
+                  color: "#FFFFFF",
+                  padding: "6px 14px",
+                  borderRadius: "var(--radius-full)",
+                  fontSize: "0.8rem",
+                  fontWeight: 600,
+                }}
+              >
+                {project.gallery![currentIdx].caption}
+              </div>
+            </div>
+
+            {/* Thumbnail Switcher */}
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "12px", marginTop: "12px" }}>
+              {project.gallery!.map((img, idx) => (
+                <button
+                  key={img.src}
+                  onClick={() => setActiveImageIdx(idx)}
+                  style={{
+                    position: "relative",
+                    height: "92px",
+                    borderRadius: "10px",
+                    overflow: "hidden",
+                    border: currentIdx === idx ? "3px solid var(--accent-coral)" : "1.5px solid var(--border-color)",
+                    opacity: currentIdx === idx ? 1 : 0.72,
+                    cursor: "pointer",
+                    background: "#1E1B18",
+                    transition: "all 0.2s ease",
+                  }}
+                >
+                  <Image
+                    src={img.src}
+                    alt={img.caption}
+                    fill
+                    sizes="260px"
+                    style={{ objectFit: "cover" }}
+                  />
+                </button>
+              ))}
+            </div>
+          </div>
+        ) : (
+          <div
+            style={{
+              position: "relative",
+              width: "100%",
+              height: "320px",
+              borderRadius: "var(--radius-md)",
+              overflow: "hidden",
+              border: "2px solid var(--border-dark)",
+              boxShadow: "var(--shadow-pop-sm)",
+              marginBottom: "28px",
+            }}
+          >
+            <ProjectVisual type={project.visualType} />
+          </div>
+        )}
 
         {/* Metrics Grid */}
         <div

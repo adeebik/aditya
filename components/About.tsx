@@ -31,7 +31,7 @@ export default function About() {
                   fontWeight: 400,
                 }}
               >
-                I&apos;m <strong style={{ color: "var(--text-primary)" }}>Aditya Kumar</strong>, a BBA graduate from Kristu Jayanti College and current MBA candidate at{" "}
+                I&apos;m <strong style={{ color: "var(--text-primary)" }}>Aditya Kumar</strong>, an MBA candidate at{" "}
                 <span
                   style={{
                     borderBottom: "3px solid var(--accent-coral)",
@@ -39,10 +39,10 @@ export default function About() {
                     color: "var(--text-primary)",
                   }}
                 >
-                  Lovely Professional University (2028)
-                </span>
-                , bringing 2 years of frontline operational discipline from{" "}
-                <strong style={{ color: "var(--text-primary)" }}>IndiGo</strong> in Delhi.
+                  Lovely Professional University (Class of 2028)
+                </span>{" "}
+                and BBA graduate from Kristu Jayanti College, currently contributing as a{" "}
+                <strong style={{ color: "var(--text-primary)" }}>Growth Intern at A4G Impact Collaborative</strong>.
               </p>
 
               <p
@@ -53,7 +53,8 @@ export default function About() {
                   fontWeight: 400,
                 }}
               >
-                As Executive in Cargo Operations, I managed high-volume client and vendor communication as a single point of contact, tracked daily performance data in Excel, and fixed process gaps—cutting average issue-resolution time from hours to minutes and maintaining zero audit compliance findings.
+                Prior to my MBA, I spent two years at{" "}
+                <strong style={{ color: "var(--text-primary)" }}>IndiGo</strong> in Delhi as Executive, Cargo Operations—managing high-volume client and vendor communication, monitoring performance metrics in Excel, resolving process gaps, and maintaining zero audit compliance findings.
               </p>
 
               <p
@@ -64,9 +65,9 @@ export default function About() {
                   fontWeight: 400,
                 }}
               >
-                Now, I&apos;m channeling that same execution rigor into{" "}
-                <strong style={{ color: "var(--text-primary)" }}>growth and marketing</strong>: reaching audiences and student communities, tracking what converts, and turning customer feedback into sharper campaigns—backed by{" "}
-                <strong style={{ color: "var(--text-primary)" }}>MS Excel reporting</strong>, clear written communication, and cross-functional collaboration.
+                Beyond corporate operations and Patron Program stakeholder outreach at A4G, I also co-founded{" "}
+                <strong style={{ color: "var(--text-primary)" }}>TOT&apos;EM</strong>—a live entrepreneurship tote bag brand generating{" "}
+                <strong style={{ color: "var(--text-primary)" }}>₹15,000 in sales</strong>—combining Excel-based reporting, clear written communication, and cross-functional execution.
               </p>
             </div>
 
@@ -111,7 +112,7 @@ export default function About() {
                     Growth &amp; Outreach
                   </h4>
                   <p style={{ fontSize: "0.8rem", color: "var(--text-muted)" }}>
-                    Campaigns &amp; Feedback
+                    A4G Patron &amp; Brand Sales
                   </p>
                 </div>
               </div>
@@ -233,7 +234,7 @@ export default function About() {
                   }}
                 >
                   <MapPin size={13} color="#EA580C" />
-                  <span>Delhi, India</span>
+                  <span>Phagwara, India</span>
                 </div>
 
                 <span
@@ -247,7 +248,7 @@ export default function About() {
                     fontWeight: 700,
                   }}
                 >
-                  Open to Opportunities
+                  Growth Intern @ A4G
                 </span>
               </div>
 
@@ -310,7 +311,7 @@ export default function About() {
                     2+ Years
                   </div>
                   <div style={{ fontSize: "0.78rem", color: "var(--text-secondary)" }}>
-                    IndiGo Cargo Ops
+                    IndiGo + A4G Intern
                   </div>
                 </div>
 
@@ -323,13 +324,13 @@ export default function About() {
                   }}
                 >
                   <div style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--text-muted)", textTransform: "uppercase" }}>
-                    Core Toolkit
+                    TOT&apos;EM Brand
                   </div>
-                  <div style={{ fontFamily: "var(--font-heading)", fontSize: "1.15rem", fontWeight: 700, marginTop: "4px" }}>
-                    MS Excel
+                  <div style={{ fontFamily: "var(--font-heading)", fontSize: "1.2rem", fontWeight: 700, marginTop: "4px" }}>
+                    ₹15,000
                   </div>
                   <div style={{ fontSize: "0.78rem", color: "var(--text-secondary)" }}>
-                    + PowerPoint &amp; Word
+                    Live Sales Generated
                   </div>
                 </div>
               </div>

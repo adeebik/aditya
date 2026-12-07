@@ -7,6 +7,7 @@ interface ExpItem {
   id: string;
   initials: string;
   badgeBg: string;
+  badgeType?: string;
   role: string;
   company: string;
   location: string;
@@ -18,9 +19,41 @@ interface ExpItem {
 
 const experiences: ExpItem[] = [
   {
+    id: "a4g-growth-intern",
+    initials: "A4G",
+    badgeBg: "#EA580C",
+    badgeType: "Internship",
+    role: "Growth Intern",
+    company: "A4G Impact Collaborative",
+    location: "Patron Program & Partnerships",
+    period: "November 2026 – Present",
+    kpis: [
+      { value: "Patron", label: "Program Expansion" },
+      { value: "360°", label: "Stakeholder Outreach" },
+      { value: "Strategic", label: "Networking Initiatives" },
+      { value: "Active", label: "Current Role" },
+    ],
+    bullets: [
+      "Contributing to the development and expansion of the Patron Program through strategic outreach, engagement, and relationship management.",
+      "Identifying and engaging with key stakeholders, industry professionals, and potential patrons whose expertise, influence, and vision align with A4G's mission and objectives.",
+      "Driving strategic networking initiatives to establish meaningful professional relationships and explore potential collaborations.",
+      "Building a sustainable ecosystem of trusted individuals who can contribute their expertise, resources, and support towards A4G's long-term vision.",
+      "Supporting organisational growth by strengthening stakeholder relationships and developing a collaborative network built on shared values, mutual trust, and long-term impact.",
+    ],
+    tags: [
+      "Patron Program",
+      "Strategic Outreach",
+      "Stakeholder Engagement",
+      "Relationship Management",
+      "Networking",
+      "Ecosystem Building",
+    ],
+  },
+  {
     id: "indigo-cargo",
     initials: "6E",
     badgeBg: "#0F766E",
+    badgeType: "Full-Time",
     role: "Executive, Cargo Operations",
     company: "IndiGo",
     location: "Delhi",
@@ -119,7 +152,7 @@ export default function Experience({ onOpenResume }: ExperienceProps) {
                     justifyContent: "center",
                     fontFamily: "var(--font-heading)",
                     fontWeight: 700,
-                    fontSize: "0.82rem",
+                    fontSize: exp.initials.length > 2 ? "0.68rem" : "0.82rem",
                     boxShadow: "0 4px 10px rgba(0,0,0,0.15)",
                     border: "2px solid #ffffff",
                     zIndex: 2,
@@ -148,9 +181,25 @@ export default function Experience({ onOpenResume }: ExperienceProps) {
                     }}
                   >
                     <div>
-                      <h3 style={{ fontSize: "1.32rem", fontWeight: 700, color: "var(--text-primary)" }}>
-                        {exp.role}
-                      </h3>
+                      <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap" }}>
+                        <h3 style={{ fontSize: "1.32rem", fontWeight: 700, color: "var(--text-primary)" }}>
+                          {exp.role}
+                        </h3>
+                        {exp.badgeType && (
+                          <span
+                            style={{
+                              fontSize: "0.72rem",
+                              fontWeight: 700,
+                              padding: "2px 9px",
+                              borderRadius: "var(--radius-full)",
+                              background: exp.badgeType === "Internship" ? "var(--accent-coral-bg)" : "var(--accent-primary-light)",
+                              color: exp.badgeType === "Internship" ? "#C2410C" : "var(--accent-primary)",
+                            }}
+                          >
+                            {exp.badgeType}
+                          </span>
+                        )}
+                      </div>
                       <div
                         style={{
                           display: "flex",
@@ -184,7 +233,7 @@ export default function Experience({ onOpenResume }: ExperienceProps) {
                         color: "var(--text-primary)",
                       }}
                     >
-                      <Calendar size={13} color="#0F766E" />
+                      <Calendar size={13} color={exp.badgeBg} />
                       <span>{exp.period}</span>
                     </div>
                   </div>
@@ -211,7 +260,7 @@ export default function Experience({ onOpenResume }: ExperienceProps) {
                         <div
                           style={{
                             fontFamily: "var(--font-heading)",
-                            fontSize: "1.3rem",
+                            fontSize: "1.26rem",
                             fontWeight: 700,
                             color: "var(--text-primary)",
                             lineHeight: 1.1,
@@ -251,7 +300,7 @@ export default function Experience({ onOpenResume }: ExperienceProps) {
                       >
                         <span
                           style={{
-                            color: "var(--accent-coral)",
+                            color: exp.badgeBg,
                             marginTop: "2px",
                             flexShrink: 0,
                             fontWeight: 900,

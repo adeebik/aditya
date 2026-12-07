@@ -50,7 +50,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               Aditya Kumar — Resume
             </h3>
             <p style={{ fontSize: "0.84rem", color: "var(--text-muted)", fontWeight: 600 }}>
-              Growth &amp; Marketing • Operations • Excel KPI Reporting
+              Growth &amp; Marketing • Stakeholder Outreach • Operations &amp; Excel Reporting
             </p>
           </div>
 
@@ -115,7 +115,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               }}
             >
               <span style={{ display: "inline-flex", alignItems: "center", gap: "5px" }}>
-                <MapPin size={14} color="#0F766E" /> Delhi
+                <MapPin size={14} color="#0F766E" /> Phagwara
               </span>
               <span style={{ display: "inline-flex", alignItems: "center", gap: "5px" }}>
                 <Phone size={14} color="#0F766E" /> +91-9580072770
@@ -140,7 +140,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               Summary
             </h4>
             <p style={{ fontSize: "0.92rem", color: "var(--text-secondary)", lineHeight: 1.6 }}>
-              BBA graduate and current MBA student (Lovely Professional University, 2028) with 2 years at IndiGo managing high-volume client and vendor communication, tracking performance data, and fixing process gaps. Bringing that same follow-through to growth and marketing: reaching students and target audiences, tracking what converts, and turning feedback into better campaigns. Strong in Excel reporting, written communication, and working with cross-functional teams.
+              MBA candidate at Lovely Professional University (Class of 2028) and BBA graduate, with two years of experience at IndiGo managing high-volume client and vendor communication, monitoring performance metrics and resolving process gaps. Proficient in Excel-based reporting and written communication, and experienced in working with cross-functional teams.
             </p>
           </div>
 
@@ -155,9 +155,43 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
             </div>
             <ul style={{ paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "0.9rem", color: "var(--text-secondary)" }}>
               <li>Cut average issue-resolution time from hours to minutes across high-volume daily client and vendor requests, as the single point of contact between clients, vendors, and internal teams.</li>
-              <li>Reduced recurring delays and complaints within the first 6 months by tracing root causes and guiding teammates to implement lasting process fixes.</li>
-              <li>Delivered weekly and monthly operational KPI reports to leadership—built in Excel from daily operational data records—tracking overall productivity, order fulfillment time, and supply chain speed.</li>
+              <li>Reduced recurring delays and complaints in the very first 6 months by tracing root causes and getting teammates to implement the fixes.</li>
+              <li>Delivered weekly and monthly reports on operational KPIs to leadership that informed overall productivity, monitored order fulfillment time, and tracked supply chain speed—built in Excel from daily operational data records.</li>
               <li>Kept all shipments audit-clean (zero compliance findings) by owning documentation and data accuracy end to end.</li>
+            </ul>
+          </div>
+
+          {/* Internship */}
+          <div>
+            <h4 style={{ fontSize: "0.9rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "var(--accent-primary)", marginBottom: "8px" }}>
+              Internship
+            </h4>
+            <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "8px", marginBottom: "6px" }}>
+              <strong style={{ fontSize: "0.98rem" }}>Growth Intern — A4G Impact Collaborative</strong>
+              <span style={{ fontSize: "0.85rem", color: "var(--text-muted)", fontWeight: 600 }}>November 2026 – Present</span>
+            </div>
+            <ul style={{ paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "0.9rem", color: "var(--text-secondary)" }}>
+              <li>Contributing to the development and expansion of the Patron Program through strategic outreach, engagement, and relationship management.</li>
+              <li>Identifying and engaging with key stakeholders, industry professionals, and potential patrons whose expertise, influence, and vision align with A4G&apos;s mission and objectives.</li>
+              <li>Driving strategic networking initiatives to establish meaningful professional relationships and explore potential collaborations.</li>
+              <li>Building a sustainable ecosystem of trusted individuals who can contribute their expertise, resources, and support towards A4G&apos;s long-term vision.</li>
+              <li>Supporting organisational growth by strengthening stakeholder relationships and developing a collaborative network built on shared values, mutual trust, and long-term impact.</li>
+            </ul>
+          </div>
+
+          {/* Live Project */}
+          <div>
+            <h4 style={{ fontSize: "0.9rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "var(--accent-primary)", marginBottom: "8px" }}>
+              Projects
+            </h4>
+            <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "8px", marginBottom: "6px" }}>
+              <strong style={{ fontSize: "0.98rem" }}>TOT’EM – Co-Founder | Live Entrepreneurship Project</strong>
+              <span style={{ fontSize: "0.85rem", color: "var(--text-muted)", fontWeight: 600 }}>₹15,000 Total Sales</span>
+            </div>
+            <ul style={{ paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "0.9rem", color: "var(--text-secondary)" }}>
+              <li>Established TOT’EM, a tote bag brand, as part of a team-based entrepreneurship project.</li>
+              <li>Led product promotion, marketing, and group sales activities, generating ₹15,000 in total sales.</li>
+              <li>Gained hands-on experience in brand development, customer engagement, and sales management.</li>
             </ul>
           </div>
 
@@ -193,9 +227,9 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               Skills
             </h4>
             <div style={{ display: "flex", flexDirection: "column", gap: "5px", fontSize: "0.9rem", color: "var(--text-secondary)" }}>
-              <div><strong style={{ color: "var(--text-primary)" }}>Growth &amp; Marketing:</strong> Stakeholder outreach, customer feedback analysis, performance reporting, written communication</div>
+              <div><strong style={{ color: "var(--text-primary)" }}>Growth &amp; marketing:</strong> Stakeholder outreach, customer feedback analysis, performance reporting, written communication</div>
               <div><strong style={{ color: "var(--text-primary)" }}>Tools:</strong> MS Office (Excel, PowerPoint, Word)</div>
-              <div><strong style={{ color: "var(--text-primary)" }}>Working Style:</strong> Problem-solving, active listening, patience under pressure</div>
+              <div><strong style={{ color: "var(--text-primary)" }}>Working style:</strong> Problem-solving, active listening, patience under pressure</div>
             </div>
           </div>
         </div>

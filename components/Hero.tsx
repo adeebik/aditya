@@ -72,7 +72,7 @@ export default function Hero() {
               }}
             >
               <MapPin size={15} color="#0F766E" />
-              <span>Delhi • Growth, Marketing &amp; Operations</span>
+              <span>Phagwara • Growth Intern @ A4G &amp; Ex-IndiGo</span>
             </div>
 
             <svg
@@ -145,15 +145,16 @@ export default function Hero() {
           style={{
             fontSize: "clamp(1.02rem, 1.8vw, 1.2rem)",
             color: "var(--text-secondary)",
-            maxWidth: "750px",
+            maxWidth: "770px",
             margin: "0 auto 38px auto",
             fontWeight: 500,
             textAlign: "center",
           }}
         >
-          BBA graduate &amp; MBA candidate (LPU &apos;28) with 2 years at{" "}
-          <strong style={{ color: "var(--text-primary)" }}>IndiGo</strong> turning high-volume client communication,{" "}
-          <strong style={{ color: "var(--text-primary)" }}>Excel KPI tracking</strong>, and process fixes into measurable growth.
+          MBA candidate at LPU (Class of 2028), Growth Intern at{" "}
+          <strong style={{ color: "var(--text-primary)" }}>A4G Impact Collaborative</strong>, and Co-Founder of{" "}
+          <strong style={{ color: "var(--text-primary)" }}>TOT&apos;EM</strong> — backed by 2 years at{" "}
+          <strong style={{ color: "var(--text-primary)" }}>IndiGo</strong> &amp; Excel KPI reporting.
         </p>
 
         {/* Hero 3-Column Stage */}
@@ -201,7 +202,7 @@ export default function Hero() {
                 marginBottom: "12px",
               }}
             >
-              Cut average issue-resolution time from hours to minutes at IndiGo while keeping every shipment audit-clean with zero compliance findings.
+              Driving Patron Program expansion at A4G Impact Collaborative after 2 years at IndiGo—where I cut resolution times from hours to minutes with zero audit findings.
             </p>
             <div style={{ display: "flex", alignItems: "center", gap: "7px" }}>
               <span
@@ -225,7 +226,7 @@ export default function Hero() {
                   color: "var(--text-primary)",
                 }}
               >
-                Ex-Cargo Operations, IndiGo
+                Growth Intern • A4G Impact Collaborative
               </span>
             </div>
           </div>
@@ -310,7 +311,7 @@ export default function Hero() {
                     backgroundColor: "#34D399",
                   }}
                 />
-                <span>Delhi • MBA &apos;28</span>
+                <span>Phagwara • MBA &apos;28</span>
               </div>
             </div>
 
@@ -325,8 +326,8 @@ export default function Hero() {
                 transform: "rotate(-6deg)",
               }}
             >
-              <span>📈</span>
-              <span>Growth &amp; Ops</span>
+              <span>🌱</span>
+              <span>A4G Growth</span>
             </div>
 
             <div
@@ -353,8 +354,8 @@ export default function Hero() {
                 transform: "rotate(4deg)",
               }}
             >
-              <span>🤝</span>
-              <span>Outreach</span>
+              <span>👜</span>
+              <span>TOT&apos;EM ₹15K</span>
             </div>
 
             <div
@@ -367,8 +368,8 @@ export default function Hero() {
                 transform: "rotate(-4deg)",
               }}
             >
-              <span>⚡</span>
-              <span>Root-Cause Fix</span>
+              <span>🤝</span>
+              <span>Outreach</span>
             </div>
 
             {/* Floating Glass Pill Action Bar */}
@@ -408,7 +409,7 @@ export default function Hero() {
                   transition: "all 0.2s ease",
                 }}
               >
-                <span>Case Studies</span>
+                <span>Projects</span>
                 <span style={{ fontSize: "0.95rem" }}>↗</span>
               </a>
               <a
@@ -477,7 +478,7 @@ export default function Hero() {
               }}
             >
               <TrendingUp size={14} />
-              <span>Zero Audit Findings</span>
+              <span>TOT&apos;EM: ₹15,000 Sales</span>
             </div>
           </div>
         </div>

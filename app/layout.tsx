@@ -19,7 +19,7 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   title: "Aditya Kumar | Growth, Marketing & Operations Portfolio",
   description:
-    "Portfolio of Aditya Kumar — MBA candidate (LPU '28), BBA graduate (Kristu Jayanti College), and former Executive in Cargo Operations at IndiGo (2 years). Skilled in stakeholder outreach, Excel KPI reporting, customer feedback analysis, and cross-functional execution.",
+    "Portfolio of Aditya Kumar — MBA candidate at Lovely Professional University (Class of 2028), Growth Intern at A4G Impact Collaborative, Co-Founder of TOT'EM, and former Executive in Cargo Operations at IndiGo (2 years). Skilled in stakeholder outreach, Excel-based reporting, and cross-functional execution.",
   authors: [
     {
       name: "Aditya Kumar",
@@ -28,20 +28,22 @@ export const metadata: Metadata = {
   ],
   keywords: [
     "Aditya Kumar",
+    "Growth Intern",
+    "A4G Impact Collaborative",
+    "TOT'EM",
     "Growth and Marketing",
     "Operations Executive",
     "IndiGo Cargo Operations",
     "Excel Reporting",
     "Stakeholder Outreach",
-    "Customer Feedback Analysis",
     "Lovely Professional University",
     "Kristu Jayanti College",
-    "Delhi",
+    "Phagwara",
   ],
   openGraph: {
     title: "Aditya Kumar | Growth, Marketing & Operations Portfolio",
     description:
-      "MBA candidate with 2 years of high-volume client & vendor operations experience at IndiGo — bringing data-driven Excel reporting and stakeholder execution to growth and marketing.",
+      "MBA candidate (LPU '28), Growth Intern at A4G Impact Collaborative, Co-Founder of TOT'EM, and 2 years at IndiGo Cargo Operations.",
     url: "https://www.linkedin.com/in/adityakumar1205",
     siteName: "Aditya Kumar Portfolio",
     locale: "en_US",

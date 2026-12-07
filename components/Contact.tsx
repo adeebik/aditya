@@ -285,7 +285,7 @@ export default function Contact({ onShowToast }: ContactProps) {
             >
               <Clock size={20} color="var(--accent-primary)" style={{ flexShrink: 0 }} />
               <div style={{ fontSize: "0.88rem", color: "var(--text-secondary)" }}>
-                <strong style={{ color: "var(--text-primary)" }}>Location &amp; Focus:</strong> Based in Delhi — pursuing MBA (2028) at LPU and open to Growth, Marketing &amp; Operations roles.
+                <strong style={{ color: "var(--text-primary)" }}>Location &amp; Focus:</strong> Based in Phagwara — MBA candidate (Class of 2028) at LPU and Growth Intern at A4G Impact Collaborative.
               </div>
             </div>
           </div>

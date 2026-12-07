@@ -62,7 +62,7 @@ export default function Footer() {
             </div>
 
             <p style={{ fontSize: "0.92rem", color: "#93A3AC", lineHeight: 1.6 }}>
-              BBA graduate and MBA candidate (LPU &apos;28) with 2 years at IndiGo Cargo Operations. Combining stakeholder outreach, Excel KPI reporting, and customer feedback analysis to drive growth.
+              MBA candidate at LPU (Class of 2028), Growth Intern at A4G Impact Collaborative, and Co-Founder of TOT&apos;EM—backed by 2 years at IndiGo Cargo Operations and Excel KPI reporting.
             </p>
           </div>
 
@@ -158,7 +158,7 @@ export default function Footer() {
                 </li>
                 <li style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                   <MapPin size={14} color="#FB923C" />
-                  <span>Delhi, India</span>
+                  <span>Phagwara, India</span>
                 </li>
               </ul>
             </div>
@@ -202,7 +202,7 @@ export default function Footer() {
           }}
         >
           <div>© {new Date().getFullYear()} Aditya Kumar. All rights reserved.</div>
-          <div>Growth, Marketing &amp; Operations Portfolio • Delhi</div>
+          <div>Growth, Marketing &amp; Operations Portfolio • Phagwara</div>
         </div>
       </div>
     </footer>

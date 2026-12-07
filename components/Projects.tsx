@@ -6,8 +6,55 @@ import { ProjectData, ProjectVisual } from "./ProjectModal";
 
 export const projectsData: ProjectData[] = [
   {
-    id: "issue-resolution-spoc",
+    id: "totem-live-entrepreneurship",
     num: "01",
+    category: "Entrepreneurship & Brand",
+    title: "TOT’EM – Co-Founder | Live Entrepreneurship Project",
+    subtitle: "Where Folklore Meets Forest • Tote Bag Brand & Group Sales",
+    description:
+      "Established TOT’EM, a tote bag brand, as part of a team-based live entrepreneurship project—leading product promotion, marketing, and group sales activities to generate ₹15,000 in total sales.",
+    fullStory: [
+      "Co-founded TOT’EM around the storytelling identity 'Where Folklore meets Forest — Carried by wing, rooted by mountain, held by story,' crafting distinct product editions including botanical cream canvas and gold-embroidered black totes.",
+      "Spearheaded product promotion, marketing outreach, and coordinated group sales drives across buyers, converting brand interest into ₹15,000 in total sales.",
+      "Built hands-on capability in brand positioning, customer engagement, pricing conversations, and end-to-end sales management.",
+    ],
+    metrics: [
+      { value: "₹15,000", label: "Total Sales Generated", arrow: true },
+      { value: "Co-Founder", label: "Team Venture Role", arrow: false },
+      { value: "Brand + Sales", label: "End-to-End Execution", arrow: false },
+    ],
+    highlights: [
+      "Brand Identity & Product Positioning",
+      "Product Promotion & Marketing",
+      "Group Sales Activities (₹15,000)",
+      "Customer Engagement & Sales Management",
+    ],
+    visualType: "totem-brand",
+    gallery: [
+      {
+        src: "/projects/totem-cream.jpg",
+        caption: "TOT'EM Cream Botanical Edition — \"Where Folklore meets Forest\"",
+      },
+      {
+        src: "/projects/totem-black.jpg",
+        caption: "TOT'EM Black Crest Edition — Gold-Embroidered Emblem",
+      },
+      {
+        src: "/projects/totem-brand.jpg",
+        caption: "TOT'EM Brand Identity — \"Carried by wing, rooted by mountain, held by story.\"",
+      },
+    ],
+    tags: [
+      "Brand Development",
+      "Marketing & Promotion",
+      "Sales Management",
+      "Customer Engagement",
+      "Entrepreneurship",
+    ],
+  },
+  {
+    id: "issue-resolution-spoc",
+    num: "02",
     category: "Stakeholder & Client Ops",
     title: "High-Volume Issue Resolution & Single-Point Coordination",
     subtitle: "IndiGo Cargo Operations, Delhi • Hours-to-Minutes Turnaround",
@@ -16,7 +63,7 @@ export const projectsData: ProjectData[] = [
     fullStory: [
       "Triaged urgent client and vendor escalations across daily cargo queues, replacing fragmented handoffs with clear single-owner communication.",
       "Coordinated directly across internal teams and external vendors so bottlenecks were resolved in minutes rather than stalling for hours.",
-      "Built the responsive communication habits and stakeholder follow-through directly applicable to high-velocity growth, community outreach, and customer conversion.",
+      "Built the responsive communication habits and stakeholder follow-through directly applicable to high-velocity growth, community outreach, and partnership building.",
     ],
     metrics: [
       { value: "Hrs → Mins", label: "Issue Resolution Time", arrow: true },
@@ -40,7 +87,7 @@ export const projectsData: ProjectData[] = [
   },
   {
     id: "root-cause-audit-compliance",
-    num: "02",
+    num: "03",
     category: "Process & Compliance",
     title: "Root-Cause Delay Reduction & Zero-Finding Audit Governance",
     subtitle: "IndiGo Cargo Operations, Delhi • First 6 Months Process Fix",
@@ -73,7 +120,7 @@ export const projectsData: ProjectData[] = [
   },
   {
     id: "excel-kpi-reporting",
-    num: "03",
+    num: "04",
     category: "Analytics & Reporting",
     title: "Leadership Operational KPI Reporting in MS Excel",
     subtitle: "IndiGo Cargo Operations, Delhi • Weekly & Monthly Visibility",
@@ -82,7 +129,7 @@ export const projectsData: ProjectData[] = [
     fullStory: [
       "Consolidated daily operational data logs into structured MS Excel trackers and executive summary tables for leadership review.",
       "Monitored key throughput indicators including overall team productivity, order fulfillment turnaround, and supply chain velocity.",
-      "Translated raw operational records into crisp, decision-ready reporting—forming the analytical backbone for tracking marketing funnel metrics and campaign conversions.",
+      "Translated raw operational records into crisp, decision-ready reporting—forming the analytical backbone for tracking marketing outreach and growth metrics.",
     ],
     metrics: [
       { value: "Weekly", label: "& Monthly KPI Cadence", arrow: false },
@@ -117,6 +164,7 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
     activeFilter === "all"
       ? projectsData
       : projectsData.filter((p) => {
+          if (activeFilter === "brand") return p.category.includes("Entrepreneurship");
           if (activeFilter === "ops") return p.category.includes("Stakeholder");
           if (activeFilter === "process") return p.category.includes("Process");
           if (activeFilter === "analytics") return p.category.includes("Analytics");
@@ -169,7 +217,7 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
                 lineHeight: 1,
               }}
             >
-              featured <span style={{ fontStyle: "italic", fontWeight: 400 }}>Impact</span>
+              featured <span style={{ fontStyle: "italic", fontWeight: 400 }}>Projects</span>
             </h2>
           </div>
 
@@ -177,11 +225,11 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
             style={{
               color: "#A6B4BD",
               fontSize: "1.08rem",
-              maxWidth: "650px",
+              maxWidth: "660px",
               margin: "16px auto 0 auto",
             }}
           >
-            Key operational, stakeholder, and Excel reporting initiatives from 2 years at IndiGo—built for speed, accuracy, and measurable impact.
+            Live entrepreneurship with TOT&apos;EM (₹15,000 sales) alongside stakeholder, process, and Excel KPI initiatives from 2 years at IndiGo.
           </p>
 
           <div
@@ -231,7 +279,8 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
           }}
         >
           {[
-            { id: "all", label: "All Initiatives" },
+            { id: "all", label: "All Projects" },
+            { id: "brand", label: "TOT'EM Brand" },
             { id: "ops", label: "Stakeholder Ops" },
             { id: "process", label: "Process & Audits" },
             { id: "analytics", label: "Excel KPI Reporting" },
@@ -399,7 +448,7 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
                   className="btn-primary"
                   style={{ width: "100%", maxWidth: "260px" }}
                 >
-                  <span>Inspect Case Study</span>
+                  <span>{proj.gallery ? "View Brand & Photos" : "Inspect Case Study"}</span>
                   <ArrowUpRight size={18} />
                 </button>
               </div>
@@ -440,7 +489,7 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
                       pointerEvents: "none",
                     }}
                   >
-                    <span>Inspect Case Study</span>
+                    <span>{proj.gallery ? "View Gallery" : "Inspect Case Study"}</span>
                     <ArrowUpRight size={16} />
                   </span>
                 </div>

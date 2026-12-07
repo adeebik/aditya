@@ -58,6 +58,7 @@ export default function Home() {
 
       {/* Interactive Case Study Modal */}
       <ProjectModal
+        key={selectedProject?.id ?? "none"}
         project={selectedProject}
         onClose={() => setSelectedProject(null)}
       />

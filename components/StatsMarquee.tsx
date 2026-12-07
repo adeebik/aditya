@@ -3,14 +3,14 @@
 import React from "react";
 
 const stats = [
+  { value: "₹15,000", label: "TOT'EM Live Project Sales" },
+  { value: "A4G", label: "Growth Intern (Nov 2026–Present)" },
   { value: "2+ Yrs", label: "IndiGo Cargo Operations" },
   { value: "Hrs → Mins", label: "Issue Resolution Speed" },
   { value: "100%", label: "Audit-Clean Shipments" },
   { value: "0", label: "Compliance Findings" },
   { value: "6 Mos", label: "Root-Cause Delay Fixes" },
-  { value: "360°", label: "Client & Vendor SPOC" },
   { value: "2028", label: "MBA @ Lovely Professional Univ." },
-  { value: "3 Yrs", label: "BBA @ Kristu Jayanti College" },
 ];
 
 function StarIcon() {
