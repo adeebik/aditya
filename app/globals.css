@@ -72,7 +72,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-heading), "Bricolage Grotesque", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-heading), "Outfit", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   color: var(--text-primary);
   letter-spacing: -0.03em;
   font-weight: 700;
@@ -129,7 +129,7 @@ img {
 /* Neo-Brutalist Sticker Pills */
 .sticker-pill {
   border-radius: var(--radius-full);
-  font-family: var(--font-heading), "Bricolage Grotesque", sans-serif;
+  font-family: var(--font-heading), "Outfit", sans-serif;
   border: 2px solid var(--border-dark);
   background-color: var(--bg-card);
   color: var(--text-primary);
@@ -313,7 +313,7 @@ img {
 }
 
 .metric-box .metric-value {
-  font-family: var(--font-heading), "Bricolage Grotesque", sans-serif;
+  font-family: var(--font-heading), "Outfit", sans-serif;
   color: #fff;
   align-items: center;
   gap: 8px;
@@ -341,7 +341,7 @@ img {
 .btn-primary {
   background-color: var(--accent-primary);
   color: #fff;
-  font-family: var(--font-heading), "Bricolage Grotesque", sans-serif;
+  font-family: var(--font-heading), "Outfit", sans-serif;
   border-radius: var(--radius-full);
   border: 2px solid var(--border-dark);
   box-shadow: var(--shadow-pop);
@@ -371,7 +371,7 @@ img {
 .btn-dark {
   background-color: var(--bg-dark);
   color: #fff;
-  font-family: var(--font-heading), "Bricolage Grotesque", sans-serif;
+  font-family: var(--font-heading), "Outfit", sans-serif;
   border-radius: var(--radius-full);
   border: 2px solid var(--border-dark);
   box-shadow: var(--shadow-pop);
@@ -395,7 +395,7 @@ img {
 
 .btn-outline {
   color: var(--text-primary);
-  font-family: var(--font-heading), "Bricolage Grotesque", sans-serif;
+  font-family: var(--font-heading), "Outfit", sans-serif;
   border-radius: var(--radius-full);
   border: 2px solid var(--border-dark);
   box-shadow: var(--shadow-pop-sm);
@@ -463,7 +463,7 @@ img {
   color: #fff;
   border: 2px solid var(--accent-primary);
   border-radius: var(--radius-full);
-  font-family: var(--font-heading), "Bricolage Grotesque", sans-serif;
+  font-family: var(--font-heading), "Outfit", sans-serif;
   z-index: 2000;
   align-items: center;
   gap: 12px;
